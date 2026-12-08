@@ -1,0 +1,17 @@
+OPENQASM 2.0;
+include "qelib1.inc";
+qreg a[3];
+creg c[3];
+rz(pi/2) a[2];
+cx a[1],a[2];
+cx a[0],a[2];
+rz(pi/4) a[2];
+cx a[1],a[2];
+cx a[0],a[2];
+cx a[0],a[1];
+rz(-pi/4) a[1];
+cx a[0],a[1];
+rz(pi/4) a[0];
+sx a[2];
+measure a[1] -> c[1];
+measure a[2] -> c[2];

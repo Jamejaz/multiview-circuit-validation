@@ -1,0 +1,18 @@
+[
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "qft_n4_transpiled",
+  "mutant_id": "qft_n4_transpiled__trojan_H__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 1.6099617446748565e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "qft_n4_transpiled",
+  "mutant_id": "qft_n4_transpiled__trojan_H__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 1.6099617446748565e-06
+ }
+]

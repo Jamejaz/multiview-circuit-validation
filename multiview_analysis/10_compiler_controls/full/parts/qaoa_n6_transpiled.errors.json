@@ -1,0 +1,34 @@
+[
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "qaoa_n6_transpiled",
+  "mutant_id": "qaoa_n6_transpiled__gate_substitution__0.1",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 3.6294936537049655e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "qaoa_n6_transpiled",
+  "mutant_id": "qaoa_n6_transpiled__gate_substitution__0.3",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 3.447992646320511e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "qaoa_n6_transpiled",
+  "mutant_id": "qaoa_n6_transpiled__gate_substitution__0.1",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 3.6294936537049655e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "qaoa_n6_transpiled",
+  "mutant_id": "qaoa_n6_transpiled__gate_substitution__0.3",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 3.447992646320511e-06
+ }
+]

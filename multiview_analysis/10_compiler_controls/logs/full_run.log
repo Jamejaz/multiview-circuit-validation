@@ -1,0 +1,103 @@
+[   4893s] dnn_n8_transpiled: 412 cases, 4 errors, 4893s
+[  13721s] basis_trotter_n4: 348 cases, 36 errors, 13721s
+[  13902s] hhl_n7_transpiled: 24 cases, 8 errors, 181s
+[  14173s] dnn_n8: 416 cases, 2 errors, 9280s
+[  14263s] hhl_n7: 24 cases, 8 errors, 90s
+[  15209s] ising_n10: 416 cases, 2 errors, 946s
+[  15872s] ising_n10_transpiled: 416 cases, 2 errors, 663s
+[  15947s] sat_n11_transpiled: 408 cases, 6 errors, 2045s
+[  16130s] dnn_n2_transpiled: 420 cases, 0 errors, 184s
+[  16212s] qaoa_n6_transpiled: 412 cases, 4 errors, 340s
+[  16406s] seca_n11_transpiled: 404 cases, 8 errors, 276s
+[  16549s] error_correctiond3_n5_transpiled: 408 cases, 6 errors, 142s
+[  16785s] qaoa_n6: 420 cases, 0 errors, 573s
+[  16892s] adder_n10_transpiled: 420 cases, 0 errors, 107s
+[  16935s] dnn_n2: 420 cases, 0 errors, 386s
+[  16988s] qpe_n9_transpiled: 420 cases, 0 errors, 96s
+[  17000s] multiply_n13_transpiled: 416 cases, 2 errors, 65s
+[  17038s] basis_test_n4_transpiled: 412 cases, 4 errors, 38s
+[  17073s] error_correctiond3_n5: 416 cases, 2 errors, 85s
+[  17076s] pea_n5_transpiled: 416 cases, 2 errors, 38s
+[  17115s] basis_test_n4: 396 cases, 12 errors, 39s
+[  17118s] vqe_n4: 24 cases, 8 errors, 2s
+[  17127s] bv_n14_transpiled: 420 cases, 0 errors, 53s
+[  17139s] basis_change_n3_transpiled: 416 cases, 2 errors, 22s
+[  17284s] seca_n11: 420 cases, 0 errors, 145s
+[  17286s] vqe_n4_transpiled: 24 cases, 8 errors, 2s
+[  17303s] simon_n6_transpiled: 420 cases, 0 errors, 17s
+[  17316s] variational_n4_transpiled: 420 cases, 0 errors, 13s
+[  17330s] variational_n4: 416 cases, 2 errors, 14s
+[  17341s] bell_n4_transpiled: 420 cases, 0 errors, 11s
+[  17387s] bv_n14: 420 cases, 0 errors, 46s
+[  17399s] qec_en_n5_transpiled: 412 cases, 4 errors, 12s
+[  17411s] qft_n4_transpiled: 416 cases, 2 errors, 12s
+[  17455s] qpe_n9: 420 cases, 0 errors, 44s
+[  17461s] quantumwalks_n2_transpiled: 420 cases, 0 errors, 6s
+[  17469s] wstate_n3_transpiled: 416 cases, 2 errors, 7s
+[  17479s] bb84_n8: 369 cases, 0 errors, 11s
+[  17494s] bell_n4: 420 cases, 0 errors, 15s
+[  17555s] sat_n7: 369 cases, 0 errors, 62s
+[  17561s] qaoa_n3_transpiled: 420 cases, 0 errors, 6s
+[  17569s] bb84_n8_transpiled: 369 cases, 0 errors, 8s
+[  17594s] pea_n5: 420 cases, 0 errors, 25s
+[  17602s] hs4_n4: 416 cases, 2 errors, 8s
+[  17607s] hs4_n4_transpiled: 420 cases, 0 errors, 6s
+[  17630s] basis_change_n3: 369 cases, 0 errors, 22s
+[  17637s] adder_n4_transpiled: 420 cases, 0 errors, 7s
+[  17645s] qec_en_n5: 420 cases, 0 errors, 8s
+[  17650s] linearsolver_n3_transpiled: 416 cases, 2 errors, 5s
+[  17655s] adder_n4: 420 cases, 0 errors, 6s
+[  17661s] fredkin_n3_transpiled: 420 cases, 0 errors, 5s
+[  17672s] simon_n6: 420 cases, 0 errors, 11s
+[  17676s] toffoli_n3_transpiled: 420 cases, 0 errors, 4s
+[  17681s] fredkin_n3: 420 cases, 0 errors, 4s
+[  17685s] linearsolver_n3: 420 cases, 0 errors, 4s
+[  17688s] lpn_n5_transpiled: 420 cases, 0 errors, 3s
+[  17717s] multiply_n13: 420 cases, 0 errors, 28s
+[  17721s] toffoli_n3: 420 cases, 0 errors, 4s
+[  17760s] adder_n10: 403 cases, 0 errors, 39s
+[  17764s] grover_n2: 416 cases, 2 errors, 4s
+[  17769s] qaoa_n3: 420 cases, 0 errors, 5s
+[  17772s] grover_n2_transpiled: 420 cases, 0 errors, 3s
+[  17779s] qft_n4: 420 cases, 0 errors, 7s
+[  17782s] iswap_n2_transpiled: 420 cases, 0 errors, 3s
+[  17786s] lpn_n5: 420 cases, 0 errors, 4s
+[  17789s] teleportation_n3_transpiled: 420 cases, 0 errors, 3s
+[  17791s] qrng_n4_transpiled: 369 cases, 0 errors, 3s
+[  17793s] deutsch_n2_transpiled: 420 cases, 0 errors, 2s
+[  17798s] quantumwalks_n2: 369 cases, 0 errors, 4s
+[  17800s] iswap_n2: 420 cases, 0 errors, 2s
+[  17803s] teleportation_n3: 403 cases, 0 errors, 3s
+[  17805s] cat_state_n4_transpiled: 420 cases, 0 errors, 2s
+[  17810s] wstate_n3: 420 cases, 0 errors, 5s
+[  17812s] cat_state_n4: 420 cases, 0 errors, 2s
+[  17814s] deutsch_n2: 420 cases, 0 errors, 2s
+[  17817s] qrng_n4: 352 cases, 0 errors, 2s
+[  17861s] sat_n11: 369 cases, 0 errors, 734s
+{
+  "run_utc": "2026-10-09T12:51:04.804785",
+  "python": "3.11.17",
+  "qiskit": "2.3.1",
+  "numpy": "1.26.4",
+  "scipy": "1.17.1",
+  "platform": "Linux-x86_64-with-glibc2.39",
+  "reference_manifest_sha256": "f3417393f2a2e525ab47ceff955e305a3cba24fe76bd3499299e051c1e716814",
+  "mutant_manifest_sha256": "f1f79b92e13ed0ae72c4c20a2323843c02ada7446b11e498614e994695c8ef3a",
+  "bridge_sha256": "6e40e3046d4a6b56112c6a9f3ef8bf582bebbbca0f10883a8acd840a63571ac9",
+  "runner_sha256": "3263157c403adf8c9af25245619d74ec3eccac36a0444f27b284d98ea4281c02",
+  "configs": [
+    "optimize_1",
+    "optimize_3",
+    "basis_translate",
+    "line_route_1"
+  ],
+  "seeds": [
+    0,
+    17
+  ],
+  "tv_tolerance": 1e-08,
+  "n_references": 76,
+  "n_cases": 29657,
+  "n_errors": 142,
+  "wall_seconds": 17861.9
+}

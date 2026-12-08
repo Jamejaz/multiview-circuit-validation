@@ -1,0 +1,15 @@
+# Python 3.11. Qiskit 2.x is required (see README).
+qiskit==2.3.1
+qiskit-aer==0.17.2
+rustworkx==0.17.1
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.17.1
+networkx==3.6.1
+scikit-learn==1.9.1
+statsmodels==0.15.0
+matplotlib==3.11.2
+seaborn==0.13.2
+tqdm==4.70.1
+tabulate==0.10.0
+mqt.qcec==3.11.0

@@ -1,0 +1,5 @@
+{
+  "circuits_compared": 2100,
+  "with_branching": 982,
+  "max_tvd_bfs_vs_dfs": 4.568827954853916e-16
+}

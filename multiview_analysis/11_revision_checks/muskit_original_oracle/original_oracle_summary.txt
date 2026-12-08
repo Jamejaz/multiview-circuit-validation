@@ -1,0 +1,5 @@
+program, inputs checked, failed, failed directly (WOO), failed on inputs in spec, failed on inputs missing from spec
+('CE', 32, 32, 32, 8, 24)
+('IQFT', 32, 32, 0, 32, 0)
+('LittleBV', 32, 24, 24, 0, 24)
+('QRAM', 32, 30, 28, 30, 0)

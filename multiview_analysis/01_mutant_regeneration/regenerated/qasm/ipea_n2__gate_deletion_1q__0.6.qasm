@@ -1,0 +1,31 @@
+OPENQASM 2.0;
+include "qelib1.inc";
+gate cu1fixed q0,q1 { u1(-3*pi/8) q1; cx q0,q1; u1(3*pi/8) q1; cx q0,q1; }
+gate ctu q0,q1 { cu1fixed q0,q1; }
+qreg q[2];
+creg c[4];
+ctu q[0],q[1];
+ctu q[0],q[1];
+ctu q[0],q[1];
+ctu q[0],q[1];
+ctu q[0],q[1];
+ctu q[0],q[1];
+ctu q[0],q[1];
+ctu q[0],q[1];
+h q[0];
+ctu q[0],q[1];
+ctu q[0],q[1];
+ctu q[0],q[1];
+ctu q[0],q[1];
+reset q[0];
+h q[0];
+ctu q[0],q[1];
+ctu q[0],q[1];
+if (c == 3) u1(-3*pi/4) q[0];
+h q[0];
+ctu q[0],q[1];
+if (c == 2) u1(-pi/4) q[0];
+if (c == 3) u1(-3*pi/8) q[0];
+if (c == 6) u1(-3*pi/4) q[0];
+if (c == 7) u1(-7*pi/8) q[0];
+h q[0];

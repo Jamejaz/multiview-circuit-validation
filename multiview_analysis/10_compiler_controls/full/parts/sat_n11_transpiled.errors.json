@@ -1,0 +1,50 @@
+[
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "sat_n11_transpiled",
+  "mutant_id": "sat_n11_transpiled__gate_deletion_2q__0.3",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 1.9321962706995995e-07
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "sat_n11_transpiled",
+  "mutant_id": "sat_n11_transpiled__gate_deletion_2q__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 9.727609095935183e-08
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "sat_n11_transpiled",
+  "mutant_id": "sat_n11_transpiled__trojan_H__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 8.221622937766348e-08
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "sat_n11_transpiled",
+  "mutant_id": "sat_n11_transpiled__gate_deletion_2q__0.3",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 1.9321962706995995e-07
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "sat_n11_transpiled",
+  "mutant_id": "sat_n11_transpiled__gate_deletion_2q__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 9.727609095935183e-08
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "sat_n11_transpiled",
+  "mutant_id": "sat_n11_transpiled__trojan_H__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 8.221622937766348e-08
+ }
+]

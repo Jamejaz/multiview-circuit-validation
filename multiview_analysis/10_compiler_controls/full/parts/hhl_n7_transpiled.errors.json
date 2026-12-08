@@ -1,0 +1,82 @@
+[
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "hhl_n7_transpiled",
+  "mutant_id": "hhl_n7_transpiled__gate_reorder__0.3",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 1.1857536259050319e-05
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "hhl_n7_transpiled",
+  "mutant_id": "hhl_n7_transpiled__gate_reorder__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 1.1551419785591415e-05
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "hhl_n7_transpiled",
+  "mutant_id": "hhl_n7_transpiled__gate_substitution__0.1",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 8.462311892363713e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "hhl_n7_transpiled",
+  "mutant_id": "hhl_n7_transpiled__trojan_NOT__0.3",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 6.775340833098943e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "hhl_n7_transpiled",
+  "mutant_id": "hhl_n7_transpiled__trojan_NOT__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 9.730396498539877e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "hhl_n7_transpiled",
+  "mutant_id": "hhl_n7_transpiled__gate_reorder__0.3",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 1.1857536259050319e-05
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "hhl_n7_transpiled",
+  "mutant_id": "hhl_n7_transpiled__gate_reorder__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 1.1551419785591415e-05
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "hhl_n7_transpiled",
+  "mutant_id": "hhl_n7_transpiled__gate_substitution__0.1",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 8.462311892363713e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "hhl_n7_transpiled",
+  "mutant_id": "hhl_n7_transpiled__trojan_NOT__0.3",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 6.775340833098943e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "hhl_n7_transpiled",
+  "mutant_id": "hhl_n7_transpiled__trojan_NOT__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 9.730396498539877e-06
+ }
+]

@@ -1,0 +1,23 @@
+\begin{table}[!ht]
+\centering
+\caption{Flag Rates on Compiler-Derived Controls (\%, $\tau=0.95$)}
+\label{tab:compiler_controls}
+\small
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrrrrrrrr@{}}
+\toprule
+Transformation & Controls & Changed & Seed pairs & SIS & CISS & GSS & EJS & GES & GED \\
+\midrule
+Optimization level 1 & 152 & 138 & 0/76 & 77.6 & 85.5 & 77.6 & 0.0 & 89.5 & 76.3 \\
+Optimization level 3 & 152 & 138 & 0/76 & 80.3 & 85.5 & 80.3 & 2.6 & 89.5 & 76.3 \\
+Basis translation & 152 & 84 & 0/76 & 50.0 & 52.6 & 50.0 & 10.5 & 53.9 & 50.0 \\
+Line routing & 152 & 133 & 54/76 & 75.0 & 86.8 & 75.0 & 56.6 & 80.9 & 85.5 \\
+\midrule
+All & 608 & 493 & 54/304 & 70.7 & 77.6 & 70.7 & 17.4 & 78.5 & 72.0 \\
+Cancelling pairs (Table~\ref{tab:metric_comparison}) & 1,140 & 1,140 & n/a & 46.6 & 98.3 & 45.4 & 16.1 & 47.4 & 29.7 \\
+\bottomrule
+\end{tabular}
+
+\vspace{2pt}
+{\footnotesize\raggedright Controls: compiled references, two transpiler seeds (0 and 17) for each of the 76 references. Changed: the compiled circuit differs from its reference. Seed pairs: seed-0 and seed-17 compilations that differ. Flag rates are computed over all controls of a transformation.\par}
+\end{table}

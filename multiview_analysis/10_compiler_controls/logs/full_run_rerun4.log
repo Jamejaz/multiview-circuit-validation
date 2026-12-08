@@ -1,0 +1,31 @@
+[   2500s] hhl_n7: 404 cases, 8 errors, 2499s
+[   2523s] vqe_n4: 420 cases, 0 errors, 23s
+[   2541s] vqe_n4_transpiled: 420 cases, 0 errors, 19s
+[   2583s] hhl_n7_transpiled: 400 cases, 10 errors, 2583s
+{
+  "run_utc": "2026-10-09T13:36:02.840758",
+  "python": "3.11.17",
+  "qiskit": "2.3.1",
+  "numpy": "1.26.4",
+  "scipy": "1.17.1",
+  "platform": "Linux-x86_64-with-glibc2.39",
+  "reference_manifest_sha256": "f3417393f2a2e525ab47ceff955e305a3cba24fe76bd3499299e051c1e716814",
+  "mutant_manifest_sha256": "f1f79b92e13ed0ae72c4c20a2323843c02ada7446b11e498614e994695c8ef3a",
+  "bridge_sha256": "6e40e3046d4a6b56112c6a9f3ef8bf582bebbbca0f10883a8acd840a63571ac9",
+  "runner_sha256": "3263157c403adf8c9af25245619d74ec3eccac36a0444f27b284d98ea4281c02",
+  "configs": [
+    "optimize_1",
+    "optimize_3",
+    "basis_translate",
+    "line_route_1"
+  ],
+  "seeds": [
+    0,
+    17
+  ],
+  "tv_tolerance": 1e-08,
+  "n_references": 4,
+  "n_cases": 31205,
+  "n_errors": 128,
+  "wall_seconds": 2583.9
+}

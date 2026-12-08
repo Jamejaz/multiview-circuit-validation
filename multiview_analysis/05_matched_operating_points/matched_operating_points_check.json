@@ -1,0 +1,9 @@
+{
+  "threshold_inputs": "calibration-split P4 control scores only",
+  "n_splits": 500,
+  "rng_seed": 20260928,
+  "split_unit": "algorithm (reference + _transpiled twin)",
+  "n_algorithms": 44,
+  "controls_algorithms": 39,
+  "max_cal_flag_rate_minus_alpha": 0.0
+}

@@ -1,0 +1,44 @@
+{
+ "gates": {
+  "G0_reproduction": {
+   "value": "PASS",
+   "pass": true
+  },
+  "G1_refs_with_valid_controls_in_2plus_settings": {
+   "value": "10/10",
+   "rule": ">= 8/10",
+   "pass": true
+  },
+  "G2_refs_with_nontrivial_control": {
+   "value": "10/10",
+   "rule": ">= 5",
+   "pass": true
+  },
+  "G3_retained_controls_violating_output": {
+   "value": 0,
+   "compiler_changed_reference_output": 0,
+   "compiler_changed_mutant_output_excluded": 4,
+   "rule": "0 retained violations; failures documented and excluded",
+   "pass": true
+  },
+  "G4_original_metrics_unchanged": {
+   "value": "bridge executes study code; Gate 0 30/30 on all six scores and B_ideal",
+   "pass": true
+  },
+  "G5_cross_stage_feasible": {
+   "value": "80 controls, 76 with changed representation",
+   "pass": true
+  },
+  "G5_stage_aligned_feasible": {
+   "value": "7/40 seed-pair controls differ; by transform: {\"basis_translate\": 0, \"line_route_1\": 7, \"optimize_1\": 0, \"optimize_3\": 0}",
+   "pass": true,
+   "note": "only transforms with differing seed-pair outputs can support a stage-aligned control analysis"
+  }
+ },
+ "decision": "GO",
+ "pilot_behavior_changing_mutants": 19,
+ "pilot_mutants": 20,
+ "exclusions": {
+  "mutant_behaviour_changed_by_compiler": 4
+ }
+}

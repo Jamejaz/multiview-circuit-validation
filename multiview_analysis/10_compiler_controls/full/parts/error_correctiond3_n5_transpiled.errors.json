@@ -1,0 +1,50 @@
+[
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "error_correctiond3_n5_transpiled",
+  "mutant_id": "error_correctiond3_n5_transpiled__gate_deletion_2q__0.3",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 1.8616340436219958e-08
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "error_correctiond3_n5_transpiled",
+  "mutant_id": "error_correctiond3_n5_transpiled__gate_substitution__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 1.9518624408756957e-07
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "error_correctiond3_n5_transpiled",
+  "mutant_id": "error_correctiond3_n5_transpiled__trojan_H__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 1.8616338996399473e-08
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "error_correctiond3_n5_transpiled",
+  "mutant_id": "error_correctiond3_n5_transpiled__gate_deletion_2q__0.3",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 1.8616340436219958e-08
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "error_correctiond3_n5_transpiled",
+  "mutant_id": "error_correctiond3_n5_transpiled__gate_substitution__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 1.9518624408756957e-07
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "error_correctiond3_n5_transpiled",
+  "mutant_id": "error_correctiond3_n5_transpiled__trojan_H__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 1.8616338996399473e-08
+ }
+]

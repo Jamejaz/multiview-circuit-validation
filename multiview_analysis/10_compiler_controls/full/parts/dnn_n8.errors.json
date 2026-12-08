@@ -1,0 +1,18 @@
+[
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "dnn_n8",
+  "mutant_id": "dnn_n8__gate_insertion__0.1",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 4.160644843189436e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "dnn_n8",
+  "mutant_id": "dnn_n8__gate_insertion__0.1",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 4.160644843189436e-06
+ }
+]

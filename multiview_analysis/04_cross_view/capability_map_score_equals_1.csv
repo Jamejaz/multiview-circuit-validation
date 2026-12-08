@@ -1,0 +1,9 @@
+operator,GSD_baseline,EJS_baseline,GES_baseline,SIS,IGS_main
+gate_deletion_1q,0.0,1.0,0.0,0.0,0.0
+gate_deletion_2q,0.0,0.528,0.0,0.0,0.0
+gate_insertion,0.0,1.0,0.0,0.0,0.0
+gate_reorder,0.259,1.0,0.016,0.149,0.0
+gate_substitution,1.0,1.0,0.0,1.0,0.0
+qubit_swap,0.0,0.279,0.0,0.0,0.0
+trojan_H,0.0,1.0,0.0,0.0,0.0
+trojan_NOT,0.0,1.0,0.0,0.0,0.0

@@ -1,0 +1,28 @@
+{
+  "P1": 3192,
+  "P2": 3144,
+  "P3": 2028,
+  "P3_refs": 86,
+  "P3_legacy": 2064,
+  "P4": 1140,
+  "P4_refs": 76,
+  "P5": 1496,
+  "status_counts": {
+    "EFFECTIVE": 3144,
+    "NON_APPLICABLE_OR_UNCHANGED": 46,
+    "UNCHANGED_UP_TO_COMMUTATION": 2
+  },
+  "algorithms_P3": 44,
+  "algorithms_P1": 68,
+  "checks_passed": 23,
+  "checks_total": 23,
+  "hashes": {
+    "population_generated.tsv": "87535e298926c5661c1e4dd6190116bc4e5a4a4f1a50d83420f60e09e49da3d2",
+    "population_effective.tsv": "e4d460fdcbe056c8c78782910806896df0a4b0a6d0f3c2165b78079149147dd3",
+    "population_exact_behavior.tsv": "8a6cfe3622a7c40920d3651f927faeda0d1e2fe9ada9e49e0502af87f5f36ce5",
+    "population_semantics_controls.tsv": "e343d80c1dd705d40ba3e558df04d502f35eddd023ee32c6b956881740085c45",
+    "population_muskit.tsv": "de94fa6a6dff1d14e07d8441883db148cd90f1898d913602a682013b752f7ce5"
+  },
+  "timestamp": "2026-09-28T11:53:56",
+  "python": "3.11.15"
+}

@@ -1,0 +1,104 @@
+{
+  "corpus": [
+    {
+      "Category": "Small",
+      "refs": 76,
+      "generated": 1824,
+      "effective": 1791,
+      "ois_refs": 76,
+      "ois_effective": 1791
+    },
+    {
+      "Category": "Medium",
+      "refs": 37,
+      "generated": 888,
+      "effective": 876,
+      "ois_refs": 10,
+      "ois_effective": 237
+    },
+    {
+      "Category": "Large",
+      "refs": 20,
+      "generated": 480,
+      "effective": 477,
+      "ois_refs": 0,
+      "ois_effective": 0
+    },
+    {
+      "Category": "Total",
+      "refs": 133,
+      "generated": 3192,
+      "effective": 3144,
+      "ois_refs": 86,
+      "ois_effective": 2028
+    }
+  ],
+  "blind_all": {
+    "Group": "All severities",
+    "blind": 537,
+    "ciss_rec": 77.46741154562383,
+    "ois_rec": 94.59962756052141,
+    "ois_s_rec": 96.8342644320298,
+    "both_missed": 110
+  },
+  "both_missed_subst_share": [
+    108,
+    110
+  ],
+  "both_missed_share_sev0.1": 30.434782608695652,
+  "both_missed_share_sev0.6": 7.042253521126761,
+  "controls_meanSIS_core": 0.8925516877192984,
+  "controls_meanCISS_core": 0.6806065140350878,
+  "controls_maxTVD_raw": 1.6787443390421913e-15,
+  "natural_n": 159,
+  "natural_by_op": {
+    "qubit_swap": 81,
+    "trojan_NOT": 22,
+    "gate_deletion_2q": 20,
+    "gate_substitution": 15,
+    "gate_deletion_1q": 8,
+    "gate_insertion": 6,
+    "gate_reorder": 6,
+    "trojan_H": 1
+  },
+  "staged": {
+    "n": 2028,
+    "sis_flag": 1491,
+    "ciss_add": 416,
+    "remaining": 121,
+    "beh_in_sis": 91.14688128772636,
+    "beh_in_ciss": 95.67307692307692,
+    "beh_in_remaining": 90.9090909090909,
+    "beh_remaining_n": 110
+  },
+  "assoc": {
+    "SIS": {
+      "rho": 0.11026194803101956,
+      "r": 0.025103445734571773
+    },
+    "CISS": {
+      "rho": 0.2391015565642024,
+      "r": 0.19042319321648526
+    },
+    "GES": {
+      "rho": 0.23907521595081532,
+      "r": 0.20811671227031175
+    },
+    "GED": {
+      "rho": 0.1282322102217631,
+      "r": 0.176000505460878
+    },
+    "GSS": {
+      "rho": 0.08685795958863424,
+      "r": 0.0035227067865664483
+    },
+    "EJS": {
+      "rho": -0.0765747956781962,
+      "r": -0.062465884685760295
+    }
+  },
+  "assoc_SIS_CISS": {
+    "rho": 0.7901540456368428,
+    "r": 0.711945652278851
+  }
+}

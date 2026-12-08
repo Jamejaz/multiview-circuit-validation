@@ -1,0 +1,18 @@
+[
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "error_correctiond3_n5",
+  "mutant_id": "error_correctiond3_n5__gate_substitution__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 1.9518623949749125e-07
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "error_correctiond3_n5",
+  "mutant_id": "error_correctiond3_n5__gate_substitution__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 1.9518623949749125e-07
+ }
+]

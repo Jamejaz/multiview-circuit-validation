@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Fetched third-party code (see external/fetch_external.sh)
+external/muskit/
+
+# Outputs of the primary-experiment code when run locally
+/results/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+multiview_analysis/_scratch_v2/
+
+# Resumable per-reference partial outputs and scratch folders of steps 10 and 11
+multiview_analysis/11_revision_checks/*/parts/
+multiview_analysis/11_revision_checks/*/work/

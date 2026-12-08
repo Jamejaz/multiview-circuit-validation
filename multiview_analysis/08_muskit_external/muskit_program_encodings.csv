@@ -1,0 +1,5 @@
+program,n_qubits,spec_inputs,spec_encoding_input_msb_first,spec_encoding_output_msb_first,n_exact_spec_encodings,clean_encoding_input,clean_encoding_output_msb_first,ORIGINAL_published_construct_JSD_mean,ORIGINAL_published_construct_JSD_max,spec_is_uniform_for_every_input
+CE,6,8,"(5, 4, 3)","(5, 4, 2)",2,full register integer,"(2, 1, 0)",0.8097154205210411,0.8097154205210412,False
+IQFT,6,64,"(5, 4, 3, 2, 1, 0)","(5, 4, 3, 2, 1, 0)",1,full register integer,"(5, 4, 3, 2, 1, 0)",5.3787833463077885e-09,1.265588105154066e-08,True
+LittleBV,6,8,"(2, 1, 0)","(2, 1, 0)",14,full register integer,"(2, 1, 0)",0.0,0.0,False
+QRAM,7,32,"(6, 5, 4, 3, 2)","(1, 0)",1,full register integer,"(6, 5)",0.8161879788608708,1.0,False

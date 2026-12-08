@@ -1,0 +1,11 @@
+circuit_id,algorithm_id,family,qasm_path,qubits,gates,transpiled_variant
+basis_trotter_n4,basis_trotter_n4,Simulation,../../../data/QASMBench/small/basis_trotter_n4/basis_trotter_n4.qasm,4,1510,False
+bb84_n8,bb84_n8,Communication,../../../data/QASMBench/small/bb84_n8/bb84_n8.qasm,8,43,False
+bell_n4,bell_n4,State Prep,../../../data/QASMBench/small/bell_n4/bell_n4.qasm,4,37,False
+bv_n14,bv_n14,Oracle,../../../data/QASMBench/medium/bv_n14/bv_n14.qasm,14,56,False
+deutsch_n2,deutsch_n2,Oracle,../../../data/QASMBench/small/deutsch_n2/deutsch_n2.qasm,2,7,False
+dnn_n2,dnn_n2,Other,../../../data/QASMBench/small/dnn_n2/dnn_n2.qasm,2,228,False
+error_correctiond3_n5,error_correctiond3_n5,Other,../../../data/QASMBench/small/error_correctiond3_n5/error_correctiond3_n5.qasm,5,119,False
+ising_n10,ising_n10,Simulation,../../../data/QASMBench/small/ising_n10/ising_n10.qasm,10,490,False
+qrng_n4,qrng_n4,Other,../../../data/QASMBench/small/qrng_n4/qrng_n4.qasm,4,8,False
+toffoli_n3,toffoli_n3,Other,../../../data/QASMBench/small/toffoli_n3/toffoli_n3.qasm,3,21,False

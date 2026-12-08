@@ -1,0 +1,98 @@
+[
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_test_n4",
+  "mutant_id": "basis_test_n4__gate_insertion__0.1",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 1.1176484654441958e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_test_n4",
+  "mutant_id": "basis_test_n4__gate_insertion__0.3",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 4.654024402438621e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_test_n4",
+  "mutant_id": "basis_test_n4__gate_reorder__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 6.165802576198892e-07
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_test_n4",
+  "mutant_id": "basis_test_n4__trojan_H__0.1",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 1.4536989549383337e-05
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_test_n4",
+  "mutant_id": "basis_test_n4__trojan_H__0.3",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 5.328206108165122e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_test_n4",
+  "mutant_id": "basis_test_n4__trojan_NOT__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 1.424637677428062e-07
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_test_n4",
+  "mutant_id": "basis_test_n4__gate_insertion__0.1",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 1.1176484654441958e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_test_n4",
+  "mutant_id": "basis_test_n4__gate_insertion__0.3",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 4.654024402438621e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_test_n4",
+  "mutant_id": "basis_test_n4__gate_reorder__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 6.165802576198892e-07
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_test_n4",
+  "mutant_id": "basis_test_n4__trojan_H__0.1",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 1.4536989549383337e-05
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_test_n4",
+  "mutant_id": "basis_test_n4__trojan_H__0.3",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 5.328206108165122e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_test_n4",
+  "mutant_id": "basis_test_n4__trojan_NOT__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 1.424637677428062e-07
+ }
+]

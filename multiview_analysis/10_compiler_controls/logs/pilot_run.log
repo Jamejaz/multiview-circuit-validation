@@ -1,0 +1,37 @@
+[      0s] ising_n10: cached
+[      0s] dnn_n2: cached
+[      0s] error_correctiond3_n5: cached
+[      0s] bv_n14: cached
+[      0s] bb84_n8: cached
+[      0s] bell_n4: cached
+[      0s] toffoli_n3: cached
+[      0s] qrng_n4: cached
+[      0s] deutsch_n2: cached
+[   1398s] basis_trotter_n4: 38 cases, 4 errors, 1398s
+{
+  "run_utc": "2026-10-09T07:49:33.888536",
+  "python": "3.11.17",
+  "qiskit": "2.3.1",
+  "numpy": "1.26.4",
+  "scipy": "1.17.1",
+  "platform": "Linux-x86_64-with-glibc2.39",
+  "reference_manifest_sha256": "e7727b0bd1def40d8cbc9e688438d3c5475c37640e81784b56be59636dc76ec8",
+  "mutant_manifest_sha256": "f3fea44956c125befd3aa781dc7f1e0541cc9ea65073d905de6f88f294d8c604",
+  "bridge_sha256": "3fa7fe6bd1e3fa830ed377f1a2bac7a4fe4292213cd73281bc6bbfbcf7f752b8",
+  "runner_sha256": "3263157c403adf8c9af25245619d74ec3eccac36a0444f27b284d98ea4281c02",
+  "configs": [
+    "optimize_1",
+    "optimize_3",
+    "basis_translate",
+    "line_route_1"
+  ],
+  "seeds": [
+    0,
+    17
+  ],
+  "tv_tolerance": 1e-08,
+  "n_references": 10,
+  "n_cases": 452,
+  "n_errors": 4,
+  "wall_seconds": 1398.5
+}

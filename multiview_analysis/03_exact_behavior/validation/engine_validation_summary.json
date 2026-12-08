@@ -1,0 +1,19 @@
+{
+  "V1_random_unitary_max_abs_err": 1.5543122344752192e-15,
+  "V1_n": 200,
+  "V2_n": 60,
+  "V2_min_p": 0.050294416383667,
+  "V2_impossible_outcomes": 0,
+  "V2_frac_p_below_0.01": 0.0,
+  "V2_max_tvd": 0.0031774999999999,
+  "V2_with_branching": 47,
+  "V2_with_reset": 40,
+  "V2_with_ifelse": 45,
+  "V3_n": 86,
+  "V3_min_p": 0.003228683723287057,
+  "V3_impossible_outcomes": 0,
+  "V3_frac_p_below_0.01": 0.023255813953488372,
+  "V4_max_norm_error": 4.1300296516055823e-14,
+  "V5_all_deterministic": true,
+  "V3_refs_with_branching_or_reset_or_ifelse": 14
+}

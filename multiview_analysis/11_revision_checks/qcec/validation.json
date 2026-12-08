@@ -1,0 +1,10 @@
+{
+  "tests": 300,
+  "seed": 1,
+  "counts": {
+    "terminal|correct": 116,
+    "terminal|false_not_eq": 54,
+    "deferred|correct": 127,
+    "deferred|false_not_eq": 3
+  }
+}

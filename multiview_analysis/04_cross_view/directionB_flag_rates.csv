@@ -1,0 +1,22 @@
+metric,population,n,flag_rate,median_score
+SIS,P4 controls (raw-aligned),1140,0.46578947368421053,0.952979
+CISS,P4 controls (raw-aligned),1140,0.9833333333333333,0.6532055
+CISS_equal_weights,P4 controls (raw-aligned),1140,0.980701754385965,0.6813735
+CISS_no_unitary,P4 controls (raw-aligned),1140,0.9842105263157894,0.6473035
+CISS_no_usage,P4 controls (raw-aligned),1140,0.9850877192982456,0.620744
+CISS_edge_only,P4 controls (raw-aligned),1140,0.993859649122807,0.3992755
+GSS,P4 controls (raw-aligned),1140,0.4535087719298246,0.957943
+EJS,P4 controls (raw-aligned),1140,0.16140350877192983,1.0
+GES,P4 controls (raw-aligned),1140,0.47368421052631576,0.9518005
+SIS,P4 controls (original unitary core),1140,0.49473684210526314,0.950092
+CISS,P4 controls (original unitary core),1140,0.9736842105263158,0.6957450000000001
+SIS,P3 effective mutants with identical ideal output,159,0.8176100628930818,0.86419
+CISS,P3 effective mutants with identical ideal output,159,0.9308176100628931,0.545403
+CISS_equal_weights,P3 effective mutants with identical ideal output,159,0.9308176100628931,0.575946
+CISS_no_unitary,P3 effective mutants with identical ideal output,159,0.9308176100628931,0.541651
+CISS_no_usage,P3 effective mutants with identical ideal output,159,0.9433962264150944,0.509408
+CISS_edge_only,P3 effective mutants with identical ideal output,159,0.89937106918239,0.487805
+GSS,P3 effective mutants with identical ideal output,159,0.8050314465408805,0.865385
+EJS,P3 effective mutants with identical ideal output,159,0.2893081761006289,1.0
+GES,P3 effective mutants with identical ideal output,159,0.9371069182389937,0.857143
+GED,P3 effective mutants with identical ideal output,159,0.8176100628930818,0.88617

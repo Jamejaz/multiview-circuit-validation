@@ -1,0 +1,18 @@
+[
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "multiply_n13_transpiled",
+  "mutant_id": "multiply_n13_transpiled__gate_deletion_2q__0.1",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 6.673227698206219e-08
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "multiply_n13_transpiled",
+  "mutant_id": "multiply_n13_transpiled__gate_deletion_2q__0.1",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 6.673227698206219e-08
+ }
+]

@@ -1,0 +1,55 @@
+{
+  "n": 2028,
+  "GED_available": 2028,
+  "behaviour_different_B_ideal_lt_tau": 1867,
+  "any_ideal_difference": 1869,
+  "hidden_SIS_total": 508,
+  "hidden_SIS_refs": 86,
+  "hidden_SIS_refs_for_50pct": 36,
+  "hidden_SIS_top5_refs": {
+    "cc_n12.qasm": 10,
+    "shor_n5.qasm": 9,
+    "cc_n12_transpiled.qasm": 9,
+    "sat_n11_transpiled.qasm": 8,
+    "bell_n4.qasm": 8
+  },
+  "hidden_SIS_by_operator": {
+    "gate_substitution": 237,
+    "gate_reorder": 178,
+    "gate_deletion_1q": 40,
+    "gate_deletion_2q": 15,
+    "gate_insertion": 14,
+    "trojan_H": 12,
+    "trojan_NOT": 11,
+    "qubit_swap": 1
+  },
+  "hidden_CISS_total": 110,
+  "hidden_CISS_refs": 76,
+  "hidden_CISS_refs_for_50pct": 23,
+  "hidden_CISS_top5_refs": {
+    "adder_n10.qasm": 3,
+    "seca_n11.qasm": 3,
+    "cat_state_n4.qasm": 3,
+    "cc_n12.qasm": 3,
+    "pea_n5.qasm": 3
+  },
+  "hidden_CISS_by_operator": {
+    "gate_substitution": 108,
+    "gate_reorder": 2
+  },
+  "SIS_hidden_recovered_by_CISS": 398,
+  "CISS_hidden_not_SIS": 0,
+  "natural_behaviour_preserving_n": 159,
+  "natural_by_operator": {
+    "qubit_swap": 81,
+    "trojan_NOT": 22,
+    "gate_deletion_2q": 20,
+    "gate_substitution": 15,
+    "gate_deletion_1q": 8,
+    "gate_insertion": 6,
+    "gate_reorder": 6,
+    "trojan_H": 1
+  },
+  "components_recomposed_ok": 3192,
+  "components_rows": 3192
+}

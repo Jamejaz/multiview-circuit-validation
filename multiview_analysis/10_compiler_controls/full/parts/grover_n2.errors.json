@@ -1,0 +1,18 @@
+[
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "grover_n2",
+  "mutant_id": "grover_n2__gate_reorder__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 1.9518606433899244e-07
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "grover_n2",
+  "mutant_id": "grover_n2__gate_reorder__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 1.9518606433899244e-07
+ }
+]

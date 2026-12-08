@@ -1,0 +1,66 @@
+[
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "hhl_n7",
+  "mutant_id": "hhl_n7__gate_reorder__0.1",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 9.598471929340588e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "hhl_n7",
+  "mutant_id": "hhl_n7__gate_reorder__0.3",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 4.046316561898784e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "hhl_n7",
+  "mutant_id": "hhl_n7__gate_reorder__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 1.808172148099807e-05
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "hhl_n7",
+  "mutant_id": "hhl_n7__gate_substitution__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 3.591784556897758e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "hhl_n7",
+  "mutant_id": "hhl_n7__gate_reorder__0.1",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 9.598471929340588e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "hhl_n7",
+  "mutant_id": "hhl_n7__gate_reorder__0.3",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 4.046316561898784e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "hhl_n7",
+  "mutant_id": "hhl_n7__gate_reorder__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 1.808172148099807e-05
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "hhl_n7",
+  "mutant_id": "hhl_n7__gate_substitution__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 3.591784556897758e-06
+ }
+]

@@ -1,0 +1,66 @@
+[
+ {
+  "stage": "compile_reference",
+  "circuit_id": "hhl_n7",
+  "transform": "optimize_1",
+  "compiler_seed": 0,
+  "error": "CircuitError('register name \"meas\" already exists')",
+  "trace": "^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"multiview_analysis/10_compiler_controls/scripts/paper_bridge.py\", line 91, in exact_joint\n    \"\"\"Exact joint distribution over all classical registers (the study's OIS observable).\"\"\"\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"multiview_analysis/10_compiler_controls/scripts/paper_bridge.py\", line 79, in logical_readout_circuit\n    name, k = \"meas\", 0\n  File \"<site-packages>/qiskit/circuit/quantumcircuit.py\", line 3647, in add_register\n    raise CircuitError(f'register name \"{register.name}\" already exists')\nqiskit.circuit.exceptions.CircuitError: 'register name \"meas\" already exists'\n"
+ },
+ {
+  "stage": "compile_reference",
+  "circuit_id": "hhl_n7",
+  "transform": "optimize_1",
+  "compiler_seed": 17,
+  "error": "CircuitError('register name \"meas\" already exists')",
+  "trace": "^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"multiview_analysis/10_compiler_controls/scripts/paper_bridge.py\", line 91, in exact_joint\n    \"\"\"Exact joint distribution over all classical registers (the study's OIS observable).\"\"\"\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"multiview_analysis/10_compiler_controls/scripts/paper_bridge.py\", line 79, in logical_readout_circuit\n    name, k = \"meas\", 0\n  File \"<site-packages>/qiskit/circuit/quantumcircuit.py\", line 3647, in add_register\n    raise CircuitError(f'register name \"{register.name}\" already exists')\nqiskit.circuit.exceptions.CircuitError: 'register name \"meas\" already exists'\n"
+ },
+ {
+  "stage": "compile_reference",
+  "circuit_id": "hhl_n7",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "error": "CircuitError('register name \"meas\" already exists')",
+  "trace": "^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"multiview_analysis/10_compiler_controls/scripts/paper_bridge.py\", line 91, in exact_joint\n    \"\"\"Exact joint distribution over all classical registers (the study's OIS observable).\"\"\"\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"multiview_analysis/10_compiler_controls/scripts/paper_bridge.py\", line 79, in logical_readout_circuit\n    name, k = \"meas\", 0\n  File \"<site-packages>/qiskit/circuit/quantumcircuit.py\", line 3647, in add_register\n    raise CircuitError(f'register name \"{register.name}\" already exists')\nqiskit.circuit.exceptions.CircuitError: 'register name \"meas\" already exists'\n"
+ },
+ {
+  "stage": "compile_reference",
+  "circuit_id": "hhl_n7",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "error": "CircuitError('register name \"meas\" already exists')",
+  "trace": "^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"multiview_analysis/10_compiler_controls/scripts/paper_bridge.py\", line 91, in exact_joint\n    \"\"\"Exact joint distribution over all classical registers (the study's OIS observable).\"\"\"\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"multiview_analysis/10_compiler_controls/scripts/paper_bridge.py\", line 79, in logical_readout_circuit\n    name, k = \"meas\", 0\n  File \"<site-packages>/qiskit/circuit/quantumcircuit.py\", line 3647, in add_register\n    raise CircuitError(f'register name \"{register.name}\" already exists')\nqiskit.circuit.exceptions.CircuitError: 'register name \"meas\" already exists'\n"
+ },
+ {
+  "stage": "compile_reference",
+  "circuit_id": "hhl_n7",
+  "transform": "basis_translate",
+  "compiler_seed": 0,
+  "error": "CircuitError('register name \"meas\" already exists')",
+  "trace": "^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"multiview_analysis/10_compiler_controls/scripts/paper_bridge.py\", line 91, in exact_joint\n    \"\"\"Exact joint distribution over all classical registers (the study's OIS observable).\"\"\"\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"multiview_analysis/10_compiler_controls/scripts/paper_bridge.py\", line 79, in logical_readout_circuit\n    name, k = \"meas\", 0\n  File \"<site-packages>/qiskit/circuit/quantumcircuit.py\", line 3647, in add_register\n    raise CircuitError(f'register name \"{register.name}\" already exists')\nqiskit.circuit.exceptions.CircuitError: 'register name \"meas\" already exists'\n"
+ },
+ {
+  "stage": "compile_reference",
+  "circuit_id": "hhl_n7",
+  "transform": "basis_translate",
+  "compiler_seed": 17,
+  "error": "CircuitError('register name \"meas\" already exists')",
+  "trace": "^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"multiview_analysis/10_compiler_controls/scripts/paper_bridge.py\", line 91, in exact_joint\n    \"\"\"Exact joint distribution over all classical registers (the study's OIS observable).\"\"\"\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"multiview_analysis/10_compiler_controls/scripts/paper_bridge.py\", line 79, in logical_readout_circuit\n    name, k = \"meas\", 0\n  File \"<site-packages>/qiskit/circuit/quantumcircuit.py\", line 3647, in add_register\n    raise CircuitError(f'register name \"{register.name}\" already exists')\nqiskit.circuit.exceptions.CircuitError: 'register name \"meas\" already exists'\n"
+ },
+ {
+  "stage": "compile_reference",
+  "circuit_id": "hhl_n7",
+  "transform": "line_route_1",
+  "compiler_seed": 0,
+  "error": "CircuitError('register name \"meas\" already exists')",
+  "trace": "^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"multiview_analysis/10_compiler_controls/scripts/paper_bridge.py\", line 91, in exact_joint\n    \"\"\"Exact joint distribution over all classical registers (the study's OIS observable).\"\"\"\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"multiview_analysis/10_compiler_controls/scripts/paper_bridge.py\", line 79, in logical_readout_circuit\n    name, k = \"meas\", 0\n  File \"<site-packages>/qiskit/circuit/quantumcircuit.py\", line 3647, in add_register\n    raise CircuitError(f'register name \"{register.name}\" already exists')\nqiskit.circuit.exceptions.CircuitError: 'register name \"meas\" already exists'\n"
+ },
+ {
+  "stage": "compile_reference",
+  "circuit_id": "hhl_n7",
+  "transform": "line_route_1",
+  "compiler_seed": 17,
+  "error": "CircuitError('register name \"meas\" already exists')",
+  "trace": "^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"multiview_analysis/10_compiler_controls/scripts/paper_bridge.py\", line 91, in exact_joint\n    \"\"\"Exact joint distribution over all classical registers (the study's OIS observable).\"\"\"\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"multiview_analysis/10_compiler_controls/scripts/paper_bridge.py\", line 79, in logical_readout_circuit\n    name, k = \"meas\", 0\n  File \"<site-packages>/qiskit/circuit/quantumcircuit.py\", line 3647, in add_register\n    raise CircuitError(f'register name \"{register.name}\" already exists')\nqiskit.circuit.exceptions.CircuitError: 'register name \"meas\" already exists'\n"
+ }
+]

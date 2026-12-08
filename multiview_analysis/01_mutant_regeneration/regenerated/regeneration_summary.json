@@ -1,0 +1,12 @@
+{
+  "rows": 3192,
+  "rows_verified_all9": 3192,
+  "rows_all9_bit_exact": 3192,
+  "circuits_fresh_restart": [],
+  "patch": {
+    "ROOT_FOLDER": "data/QASMBench",
+    "OUTPUT_DIR": "multiview_analysis/01_mutant_regeneration/regenerated/_v2_outputdir_unused"
+  },
+  "python": "3.11.15 (main, Mar  3 2026, 09:26:23) [GCC 13.3.0]",
+  "runtime_sec": 3570.0
+}

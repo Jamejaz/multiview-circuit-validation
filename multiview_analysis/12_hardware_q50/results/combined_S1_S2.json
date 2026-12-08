@@ -1,0 +1,453 @@
+{
+ "sessions": [
+  "S1",
+  "S2"
+ ],
+ "circuits": 1295,
+ "agreement": 0.918918918918919,
+ "kappa": 0.7985391402262407,
+ "spearman_hw_JSD": 0.976860234047251,
+ "mutants_by_operator_ideal_changed": {
+  "gate_deletion_1q": {
+   "n": 78,
+   "det_S1": [
+    75,
+    78
+   ],
+   "det_S2": [
+    74,
+    78
+   ],
+   "det_both": [
+    74,
+    78
+   ],
+   "det_either": [
+    75,
+    78
+   ]
+  },
+  "gate_deletion_2q": {
+   "n": 70,
+   "det_S1": [
+    66,
+    70
+   ],
+   "det_S2": [
+    66,
+    70
+   ],
+   "det_both": [
+    66,
+    70
+   ],
+   "det_either": [
+    66,
+    70
+   ]
+  },
+  "gate_insertion": {
+   "n": 83,
+   "det_S1": [
+    82,
+    83
+   ],
+   "det_S2": [
+    82,
+    83
+   ],
+   "det_both": [
+    82,
+    83
+   ],
+   "det_either": [
+    82,
+    83
+   ]
+  },
+  "gate_reorder": {
+   "n": 85,
+   "det_S1": [
+    83,
+    85
+   ],
+   "det_S2": [
+    83,
+    85
+   ],
+   "det_both": [
+    83,
+    85
+   ],
+   "det_either": [
+    83,
+    85
+   ]
+  },
+  "gate_substitution": {
+   "n": 99,
+   "det_S1": [
+    96,
+    99
+   ],
+   "det_S2": [
+    98,
+    99
+   ],
+   "det_both": [
+    96,
+    99
+   ],
+   "det_either": [
+    98,
+    99
+   ]
+  },
+  "qubit_swap": {
+   "n": 44,
+   "det_S1": [
+    44,
+    44
+   ],
+   "det_S2": [
+    43,
+    44
+   ],
+   "det_both": [
+    43,
+    44
+   ],
+   "det_either": [
+    44,
+    44
+   ]
+  },
+  "trojan_H": {
+   "n": 129,
+   "det_S1": [
+    126,
+    129
+   ],
+   "det_S2": [
+    126,
+    129
+   ],
+   "det_both": [
+    124,
+    129
+   ],
+   "det_either": [
+    128,
+    129
+   ]
+  },
+  "trojan_NOT": {
+   "n": 91,
+   "det_S1": [
+    91,
+    91
+   ],
+   "det_S2": [
+    91,
+    91
+   ],
+   "det_both": [
+    91,
+    91
+   ],
+   "det_either": [
+    91,
+    91
+   ]
+  }
+ },
+ "mutants_by_operator_ideal_identical": {
+  "gate_deletion_1q": {
+   "n": 14,
+   "det_S1": [
+    3,
+    14
+   ],
+   "det_S2": [
+    4,
+    14
+   ],
+   "det_both": [
+    3,
+    14
+   ],
+   "det_either": [
+    4,
+    14
+   ]
+  },
+  "gate_deletion_2q": {
+   "n": 22,
+   "det_S1": [
+    14,
+    22
+   ],
+   "det_S2": [
+    13,
+    22
+   ],
+   "det_both": [
+    9,
+    22
+   ],
+   "det_either": [
+    18,
+    22
+   ]
+  },
+  "gate_insertion": {
+   "n": 47,
+   "det_S1": [
+    9,
+    47
+   ],
+   "det_S2": [
+    5,
+    47
+   ],
+   "det_both": [
+    4,
+    47
+   ],
+   "det_either": [
+    10,
+    47
+   ]
+  },
+  "gate_reorder": {
+   "n": 29,
+   "det_S1": [
+    14,
+    29
+   ],
+   "det_S2": [
+    16,
+    29
+   ],
+   "det_both": [
+    13,
+    29
+   ],
+   "det_either": [
+    17,
+    29
+   ]
+  },
+  "gate_substitution": {
+   "n": 11,
+   "det_S1": [
+    1,
+    11
+   ],
+   "det_S2": [
+    1,
+    11
+   ],
+   "det_both": [
+    1,
+    11
+   ],
+   "det_either": [
+    1,
+    11
+   ]
+  },
+  "qubit_swap": {
+   "n": 48,
+   "det_S1": [
+    46,
+    48
+   ],
+   "det_S2": [
+    47,
+    48
+   ],
+   "det_both": [
+    45,
+    48
+   ],
+   "det_either": [
+    48,
+    48
+   ]
+  },
+  "trojan_H": {
+   "n": 1,
+   "det_S1": [
+    1,
+    1
+   ],
+   "det_S2": [
+    1,
+    1
+   ],
+   "det_both": [
+    1,
+    1
+   ],
+   "det_either": [
+    1,
+    1
+   ]
+  },
+  "trojan_NOT": {
+   "n": 38,
+   "det_S1": [
+    16,
+    38
+   ],
+   "det_S2": [
+    14,
+    38
+   ],
+   "det_both": [
+    11,
+    38
+   ],
+   "det_either": [
+    19,
+    38
+   ]
+  }
+ },
+ "missed_by_SIS_CISS_ideal_changed": {
+  "n": 138,
+  "det_S1": [
+   133,
+   138
+  ],
+  "det_S2": [
+   134,
+   138
+  ],
+  "det_both": [
+   132,
+   138
+  ],
+  "det_either": [
+   135,
+   138
+  ]
+ },
+ "controls_by_type": {
+  "CX_CX_identity": {
+   "n": 78,
+   "det_S1": [
+    56,
+    78
+   ],
+   "det_S2": [
+    64,
+    78
+   ],
+   "det_both": [
+    51,
+    78
+   ],
+   "det_either": [
+    69,
+    78
+   ]
+  },
+  "HH_identity": {
+   "n": 78,
+   "det_S1": [
+    11,
+    78
+   ],
+   "det_S2": [
+    7,
+    78
+   ],
+   "det_both": [
+    3,
+    78
+   ],
+   "det_either": [
+    15,
+    78
+   ]
+  },
+  "SWAP_SWAP_identity": {
+   "n": 78,
+   "det_S1": [
+    69,
+    78
+   ],
+   "det_S2": [
+    70,
+    78
+   ],
+   "det_both": [
+    65,
+    78
+   ],
+   "det_either": [
+    74,
+    78
+   ]
+  },
+  "S_Sdg_identity": {
+   "n": 78,
+   "det_S1": [
+    12,
+    78
+   ],
+   "det_S2": [
+    11,
+    78
+   ],
+   "det_both": [
+    5,
+    78
+   ],
+   "det_either": [
+    18,
+    78
+   ]
+  },
+  "XX_identity": {
+   "n": 78,
+   "det_S1": [
+    5,
+    78
+   ],
+   "det_S2": [
+    10,
+    78
+   ],
+   "det_both": [
+    1,
+    78
+   ],
+   "det_either": [
+    14,
+    78
+   ]
+  }
+ },
+ "controls_all": {
+  "n": 390,
+  "det_S1": [
+   153,
+   390
+  ],
+  "det_S2": [
+   162,
+   390
+  ],
+  "det_both": [
+   125,
+   390
+  ],
+  "det_either": [
+   190,
+   390
+  ]
+ }
+}

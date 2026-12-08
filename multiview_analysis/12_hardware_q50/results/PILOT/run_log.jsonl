@@ -1,0 +1,4 @@
+{"step": "start", "session": "PILOT", "shots": 4000, "ref_reps": 8, "references": ["qft_n4"], "backend": "q50", "logged_utc": "2026-12-02T14:01:13+00:00"}
+{"step": "submitted", "reference": "qft_n4", "chunk": 0, "n": 23, "job_id": "8aa31d0b-9796-477a-9379-79d7690cc6fa", "attempt": 1, "logged_utc": "2026-12-02T14:01:14+00:00"}
+{"step": "done", "reference": "qft_n4", "chunk": 0, "job_id": "8aa31d0b-9796-477a-9379-79d7690cc6fa", "calibration_fields": {"first_result_metadata.calibration_set_id": "3f4917d6-d9e3-41f0-8bc9-b8b5fa155fdc"}, "logged_utc": "2026-12-02T14:01:58+00:00"}
+{"step": "session_finished", "logged_utc": "2026-12-02T14:01:58+00:00"}

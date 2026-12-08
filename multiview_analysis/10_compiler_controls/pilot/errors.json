@@ -1,0 +1,34 @@
+[
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__gate_deletion_1q__0.1",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 1.1782765288219843e-05
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__gate_insertion__0.1",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 7.000473854305031e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__gate_deletion_1q__0.1",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 1.1782765288219843e-05
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__gate_insertion__0.1",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 7.000473854305031e-06
+ }
+]

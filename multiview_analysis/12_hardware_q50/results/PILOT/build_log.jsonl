@@ -1,0 +1,3 @@
+{"step": "start", "session": "PILOT", "backend": "q50", "references": ["qft_n4"], "logged_utc": "2026-12-02T14:00:58+00:00"}
+{"step": "built", "reference": "qft_n4", "layout": [50, 51, 52, 47], "circuits": 16, "mutants": 10, "controls": 5, "ref_native_2q": 21, "controls_without_extra_gates": [], "logged_utc": "2026-12-02T14:01:00+00:00"}
+{"step": "done", "circuits_total": 16, "logged_utc": "2026-12-02T14:01:00+00:00"}

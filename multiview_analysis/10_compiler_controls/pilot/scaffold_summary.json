@@ -1,0 +1,202 @@
+{
+  "status": "DESCRIPTIVE_PILOT_ONLY",
+  "quality": {
+    "counts_by_case_type": {
+      "compiler_benign_cross_stage": 80,
+      "compiled_mutant_cross_stage": 156,
+      "compiled_mutant_stage_aligned": 156,
+      "compiler_benign_stage_aligned": 40,
+      "original_mutant": 20
+    },
+    "behavior_mismatch_controls": 0,
+    "representation_changed_controls": 0,
+    "metric_complete_rows": 452,
+    "metric_error_rows": 0
+  },
+  "comparisons": {
+    "cross_stage": {
+      "SIS": {
+        "n_controls": 80,
+        "n_behavior_changing_mutants": 148,
+        "auc_behavior_change_versus_benign": 0.5347972972972973,
+        "calibrated": {
+          "status": "DESCRIPTIVE_PILOT_ONLY",
+          "n_algorithm_groups": 10,
+          "n_splits": 500,
+          "target_fpr": 0.1,
+          "held_out_fpr_mean": 0.06419999999999998,
+          "held_out_sensitivity_mean": 0.059687770897832795,
+          "held_out_sensitivity_q05": 0.0,
+          "held_out_sensitivity_q95": 0.2894736842105263
+        }
+      },
+      "CISS": {
+        "n_controls": 80,
+        "n_behavior_changing_mutants": 148,
+        "auc_behavior_change_versus_benign": 0.5919763513513514,
+        "calibrated": {
+          "status": "DESCRIPTIVE_PILOT_ONLY",
+          "n_algorithm_groups": 10,
+          "n_splits": 500,
+          "target_fpr": 0.1,
+          "held_out_fpr_mean": 0.0903999999999999,
+          "held_out_sensitivity_mean": 0.07829116787065717,
+          "held_out_sensitivity_q05": 0.0,
+          "held_out_sensitivity_q95": 0.2361111111111111
+        }
+      },
+      "GSS": {
+        "n_controls": 80,
+        "n_behavior_changing_mutants": 148,
+        "auc_behavior_change_versus_benign": 0.5454391891891892,
+        "calibrated": {
+          "status": "DESCRIPTIVE_PILOT_ONLY",
+          "n_algorithm_groups": 10,
+          "n_splits": 500,
+          "target_fpr": 0.1,
+          "held_out_fpr_mean": 0.09600000000000004,
+          "held_out_sensitivity_mean": 0.10670313037495706,
+          "held_out_sensitivity_q05": 0.0,
+          "held_out_sensitivity_q95": 0.2894736842105263
+        }
+      },
+      "EJS": {
+        "n_controls": 80,
+        "n_behavior_changing_mutants": 148,
+        "auc_behavior_change_versus_benign": 0.5451013513513514,
+        "calibrated": {
+          "status": "DESCRIPTIVE_PILOT_ONLY",
+          "n_algorithm_groups": 10,
+          "n_splits": 500,
+          "target_fpr": 0.1,
+          "held_out_fpr_mean": 0.05840000000000006,
+          "held_out_sensitivity_mean": 0.15267679738562087,
+          "held_out_sensitivity_q05": 0.0,
+          "held_out_sensitivity_q95": 0.3055555555555556
+        }
+      },
+      "GES": {
+        "n_controls": 80,
+        "n_behavior_changing_mutants": 148,
+        "auc_behavior_change_versus_benign": 0.563597972972973,
+        "calibrated": {
+          "status": "DESCRIPTIVE_PILOT_ONLY",
+          "n_algorithm_groups": 10,
+          "n_splits": 500,
+          "target_fpr": 0.1,
+          "held_out_fpr_mean": 0.11054999999999994,
+          "held_out_sensitivity_mean": 0.1286481682146544,
+          "held_out_sensitivity_q05": 0.0,
+          "held_out_sensitivity_q95": 0.3875
+        }
+      },
+      "GED": {
+        "n_controls": 80,
+        "n_behavior_changing_mutants": 148,
+        "auc_behavior_change_versus_benign": 0.5649493243243243,
+        "calibrated": {
+          "status": "DESCRIPTIVE_PILOT_ONLY",
+          "n_algorithm_groups": 10,
+          "n_splits": 500,
+          "target_fpr": 0.1,
+          "held_out_fpr_mean": 0.10075000000000002,
+          "held_out_sensitivity_mean": 0.13720155658754737,
+          "held_out_sensitivity_q05": 0.02631578947368421,
+          "held_out_sensitivity_q95": 0.3291666666666665
+        }
+      }
+    },
+    "stage_aligned": {
+      "SIS": {
+        "n_controls": 40,
+        "n_behavior_changing_mutants": 148,
+        "auc_behavior_change_versus_benign": 0.9344594594594594,
+        "calibrated": {
+          "status": "DESCRIPTIVE_PILOT_ONLY",
+          "n_algorithm_groups": 10,
+          "n_splits": 500,
+          "target_fpr": 0.1,
+          "held_out_fpr_mean": 0.024400000000000078,
+          "held_out_sensitivity_mean": 0.88924076367389,
+          "held_out_sensitivity_q05": 0.8235294117647058,
+          "held_out_sensitivity_q95": 0.95
+        }
+      },
+      "CISS": {
+        "n_controls": 40,
+        "n_behavior_changing_mutants": 148,
+        "auc_behavior_change_versus_benign": 0.9528716216216216,
+        "calibrated": {
+          "status": "DESCRIPTIVE_PILOT_ONLY",
+          "n_algorithm_groups": 10,
+          "n_splits": 500,
+          "target_fpr": 0.1,
+          "held_out_fpr_mean": 0.08610000000000001,
+          "held_out_sensitivity_mean": 0.8037826969384259,
+          "held_out_sensitivity_q05": 0.625,
+          "held_out_sensitivity_q95": 0.9473684210526315
+        }
+      },
+      "GSS": {
+        "n_controls": 40,
+        "n_behavior_changing_mutants": 148,
+        "auc_behavior_change_versus_benign": 0.9337837837837838,
+        "calibrated": {
+          "status": "DESCRIPTIVE_PILOT_ONLY",
+          "n_algorithm_groups": 10,
+          "n_splits": 500,
+          "target_fpr": 0.1,
+          "held_out_fpr_mean": 0.024400000000000078,
+          "held_out_sensitivity_mean": 0.88924076367389,
+          "held_out_sensitivity_q05": 0.8235294117647058,
+          "held_out_sensitivity_q95": 0.95
+        }
+      },
+      "EJS": {
+        "n_controls": 40,
+        "n_behavior_changing_mutants": 148,
+        "auc_behavior_change_versus_benign": 0.5608108108108109,
+        "calibrated": {
+          "status": "DESCRIPTIVE_PILOT_ONLY",
+          "n_algorithm_groups": 10,
+          "n_splits": 500,
+          "target_fpr": 0.1,
+          "held_out_fpr_mean": 0.0,
+          "held_out_sensitivity_mean": 0.11503080495356051,
+          "held_out_sensitivity_q05": 0.0,
+          "held_out_sensitivity_q95": 0.22551470588235248
+        }
+      },
+      "GES": {
+        "n_controls": 40,
+        "n_behavior_changing_mutants": 148,
+        "auc_behavior_change_versus_benign": 0.94375,
+        "calibrated": {
+          "status": "DESCRIPTIVE_PILOT_ONLY",
+          "n_algorithm_groups": 10,
+          "n_splits": 500,
+          "target_fpr": 0.1,
+          "held_out_fpr_mean": 0.08380000000000001,
+          "held_out_sensitivity_mean": 0.7227940316477467,
+          "held_out_sensitivity_q05": 0.388562091503268,
+          "held_out_sensitivity_q95": 0.9736842105263158
+        }
+      },
+      "GED": {
+        "n_controls": 40,
+        "n_behavior_changing_mutants": 148,
+        "auc_behavior_change_versus_benign": 0.8863175675675675,
+        "calibrated": {
+          "status": "DESCRIPTIVE_PILOT_ONLY",
+          "n_algorithm_groups": 10,
+          "n_splits": 500,
+          "target_fpr": 0.1,
+          "held_out_fpr_mean": 0.08460000000000004,
+          "held_out_sensitivity_mean": 0.389513974888201,
+          "held_out_sensitivity_q05": 0.055277777777777794,
+          "held_out_sensitivity_q95": 0.8157894736842105
+        }
+      }
+    }
+  }
+}

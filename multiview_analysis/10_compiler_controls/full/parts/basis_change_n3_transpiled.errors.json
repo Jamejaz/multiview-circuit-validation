@@ -1,0 +1,18 @@
+[
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_change_n3_transpiled",
+  "mutant_id": "basis_change_n3_transpiled__gate_deletion_1q__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 1.6407310879038841e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_change_n3_transpiled",
+  "mutant_id": "basis_change_n3_transpiled__gate_deletion_1q__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 1.6407310879038841e-06
+ }
+]

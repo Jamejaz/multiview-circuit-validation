@@ -1,0 +1,25 @@
+{
+  "all_rows": {
+    "n": 94,
+    "share_with_flip_among_1024_replicates": 0.26595744680851063,
+    "mean_replicate_sd": 0.010661773512206678,
+    "share_8192_agrees_with_stored": 0.5212765957446809,
+    "exact_output_identical_to_reference": 88,
+    "share_8192_agrees_with_exact": 1.0,
+    "share_stored_1024_agrees_with_exact": 0.5212765957446809
+  },
+  "effective_only": {
+    "n": 78,
+    "share_with_flip_among_1024_replicates": 0.23076923076923078,
+    "mean_replicate_sd": 0.010443968705822123,
+    "share_8192_agrees_with_stored": 0.5512820512820513,
+    "exact_output_identical_to_reference": 72,
+    "share_8192_agrees_with_exact": 1.0,
+    "share_stored_1024_agrees_with_exact": 0.5512820512820513
+  },
+  "status_counts": {
+    "EFFECTIVE": 78,
+    "NON_APPLICABLE_OR_UNCHANGED": 14,
+    "UNCHANGED_UP_TO_COMMUTATION": 2
+  }
+}

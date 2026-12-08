@@ -1,0 +1,33 @@
+{
+  "cancel": {
+    "mutants": 2028,
+    "identical_to_reference_after": 12,
+    "identical_after_but_behavior_changing": 0,
+    "behavior_changing_mutants": 1867,
+    "controls_identical_after": 1140,
+    "controls": 1140,
+    "max_tv_canon_vs_uncanon": 1.9591363850223614e-15,
+    "identical_after_by_operator": {
+      "qubit_swap": 7,
+      "trojan_NOT": 3,
+      "trojan_H": 1,
+      "gate_insertion": 1
+    }
+  },
+  "merge": {
+    "mutants": 2028,
+    "identical_to_reference_after": 16,
+    "identical_after_but_behavior_changing": 0,
+    "behavior_changing_mutants": 1867,
+    "controls_identical_after": 1140,
+    "controls": 1140,
+    "max_tv_canon_vs_uncanon": 2.182438257891661e-13,
+    "identical_after_by_operator": {
+      "qubit_swap": 7,
+      "gate_substitution": 4,
+      "trojan_NOT": 3,
+      "trojan_H": 1,
+      "gate_insertion": 1
+    }
+  }
+}

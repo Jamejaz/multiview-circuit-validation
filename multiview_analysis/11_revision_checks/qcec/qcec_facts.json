@@ -1,0 +1,119 @@
+{
+  "effective": 3144,
+  "labelled": 3144,
+  "labels": {
+    "not_equivalent": 2455,
+    "undecided": 362,
+    "unsupported": 279,
+    "equivalent": 48
+  },
+  "labels_by_size": {
+    "<=14q": {
+      "equivalent": 42,
+      "not_equivalent": 1754,
+      "undecided": 1,
+      "unsupported": 231
+    },
+    ">14q": {
+      "equivalent": 6,
+      "not_equivalent": 701,
+      "undecided": 361,
+      "unsupported": 48
+    }
+  },
+  "unsupported_detail": {
+    "classical_control": 279
+  },
+  "agreement_with_allzero_exact_<=14q": {
+    "allzero_changed_ge_0_95": {
+      "equivalent": 0,
+      "not_equivalent": 2,
+      "undecided": 0,
+      "unsupported": 0
+    },
+    "allzero_changed_lt_0_95": {
+      "equivalent": 0,
+      "not_equivalent": 1658,
+      "undecided": 1,
+      "unsupported": 208
+    },
+    "allzero_identical": {
+      "equivalent": 42,
+      "not_equivalent": 94,
+      "undecided": 0,
+      "unsupported": 23
+    }
+  },
+  "not_equivalent_but_allzero_identical": 94,
+  "equivalent_but_allzero_changed": 0,
+  "flag_rate_at_0_95_by_label": {
+    "not_equivalent|all": {
+      "n": 2455,
+      "SIS": 0.7205702647657841,
+      "CISS": 0.9311608961303462,
+      "GSS": 0.6953156822810591,
+      "EJS": 0.16537678207739306,
+      "GES": 0.9372708757637475,
+      "GED": 0.8338085539714868
+    },
+    "not_equivalent|<=14q": {
+      "n": 1754,
+      "SIS": 0.733751425313569,
+      "CISS": 0.9464082098061574,
+      "GSS": 0.7160775370581528,
+      "EJS": 0.14082098061573547,
+      "GES": 0.9555302166476625,
+      "GED": 0.88654503990878
+    },
+    "not_equivalent|>14q": {
+      "n": 701,
+      "SIS": 0.6875891583452212,
+      "CISS": 0.8930099857346647,
+      "GSS": 0.6433666191155493,
+      "EJS": 0.2268188302425107,
+      "GES": 0.891583452211127,
+      "GED": 0.7018544935805991
+    },
+    "equivalent|all": {
+      "n": 48,
+      "SIS": 0.7291666666666666,
+      "CISS": 0.7708333333333334,
+      "GSS": 0.7083333333333334,
+      "EJS": 0.0625,
+      "GES": 0.875,
+      "GED": 0.6666666666666666
+    },
+    "equivalent|<=14q": {
+      "n": 42,
+      "SIS": 0.8333333333333334,
+      "CISS": 0.8809523809523809,
+      "GSS": 0.8095238095238095,
+      "EJS": 0.07142857142857142,
+      "GES": 1.0,
+      "GED": 0.7619047619047619
+    },
+    "equivalent|>14q": {
+      "n": 6,
+      "SIS": 0.0,
+      "CISS": 0.0,
+      "GSS": 0.0,
+      "EJS": 0.0,
+      "GES": 0.0,
+      "GED": 0.0
+    }
+  },
+  "AUC_nonequivalent_vs_equivalent": {
+    "SIS": 0.4503818737270876,
+    "CISS": 0.6520706042090971,
+    "GSS": 0.44933384249830277,
+    "EJS": 0.5556856754921928,
+    "GES": 0.5498642226748134,
+    "GED": 0.6963679565512559
+  },
+  "equivalent_by_operator": {
+    "qubit_swap": 28,
+    "gate_substitution": 12,
+    "trojan_NOT": 7,
+    "gate_insertion": 1
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "P3_simulated": 1981,
+  "P3_not_simulated_pooled_mass": 47,
+  "stored_in_central95_rate": 0.9596163553760727,
+  "stored_percentile_quartiles": {
+    "0.25": 0.375,
+    "0.5": 0.5,
+    "0.75": 0.628
+  },
+  "bias_mean_B1024_minus_B_ideal": -0.005128180867317925,
+  "mean_sd_B1024": 0.006162339877426593,
+  "expected_flag_disagreement_rate_1024": 0.017772589601211506,
+  "pairs_unstable_1024": 27,
+  "ideal_identical_expected_flag_rate_1024": 0.2137106918238994,
+  "self_null_mean_p_flag_1024": 0.3390406976744186,
+  "self_null_refs_p_flag_gt_0.5_1024": 26,
+  "bias_mean_B8192_minus_B_ideal": -0.0012300529793362633,
+  "mean_sd_B8192": 0.002203426748169916,
+  "expected_flag_disagreement_rate_8192": 0.00021706208985360932,
+  "pairs_unstable_8192": 1,
+  "ideal_identical_expected_flag_rate_8192": 0.0,
+  "self_null_mean_p_flag_8192": 0.08052325581395349,
+  "self_null_refs_p_flag_gt_0.5_8192": 8,
+  "unchanged_rows_expected_flag_1024": 0.4903472222222223,
+  "unchanged_rows_stored_flag": 17,
+  "unchanged_rows_n": 36,
+  "existing_shot_noise_rows": 94,
+  "existing_8192_decision_matches_ideal": 1.0,
+  "existing_1024_base_decision_matches_ideal": 0.5212765957446809,
+  "existing_rows_ideal_identical": 88
+}

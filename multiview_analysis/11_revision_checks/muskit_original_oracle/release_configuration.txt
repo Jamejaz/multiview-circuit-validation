@@ -1,0 +1,12 @@
+CE qubits 6 released inputs 64 clean inputs 64 range 0 63
+  measure string indices reproducing clean: [(3, 4, 5)] shots per input 100
+  spec inputs 8 [0, 1, 2] ... 7
+IQFT qubits 6 released inputs 64 clean inputs 64 range 0 63
+  measure string indices reproducing clean: [(0, 1, 2, 3, 4, 5)] shots per input 100
+  spec inputs 64 [0, 1, 2] ... 63
+LittleBV qubits 6 released inputs 64 clean inputs 64 range 0 63
+  measure string indices reproducing clean: [(3, 4, 5)] shots per input 100
+  spec inputs 8 [0, 1, 2] ... 7
+QRAM qubits 7 released inputs 128 clean inputs 128 range 0 127
+  measure string indices reproducing clean: [(0, 1)] shots per input 100
+  spec inputs 32 [0, 1, 2] ... 31

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this replication package, please cite the paper."
+title: "Replication package: Multi-View Validation of Quantum Circuits Under Controlled Mutations"
+version: "1.0.0"
+date-released: "2026-12-08"
+license: MIT
+authors:
+  - family-names: Ahmed
+    given-names: Ejaz
+    affiliation: "University of Oulu, Finland"
+  - family-names: Ye
+    given-names: Boshuai
+    affiliation: "University of Oulu, Finland"
+  - family-names: Khan
+    given-names: Arif
+    affiliation: "University of Oulu, Finland"
+preferred-citation:
+  type: article
+  title: "Multi-View Validation of Quantum Circuits Under Controlled Mutations: Structural, Interaction, and Behavioral Blind Spots"
+  authors:
+    - family-names: Ahmed
+      given-names: Ejaz
+    - family-names: Ye
+      given-names: Boshuai
+    - family-names: Khan
+      given-names: Arif
+  journal: "ACM Transactions on Software Engineering and Methodology"
+  year: 2026

@@ -1,0 +1,9 @@
+operator,n,behaviour_different,hidden_SIS,hidden_CISS,hidden_both,hidden_SIS_anydiff,hidden_CISS_anydiff,refs_hidden_SIS,refs_hidden_CISS,hidden_SIS_rate,hidden_CISS_rate
+gate_deletion_1q,258,250,40,0,0,40,0,40,0,0.16,0.0
+gate_deletion_2q,231,211,15,0,0,15,0,15,0,0.07109004739336493,0.0
+gate_insertion,258,251,14,0,0,14,0,14,0,0.055776892430278883,0.0
+gate_reorder,255,249,178,2,2,178,2,75,2,0.714859437751004,0.008032128514056224
+gate_substitution,252,237,237,108,108,237,108,82,75,1.0,0.45569620253164556
+qubit_swap,258,177,1,0,0,1,0,1,0,0.005649717514124294,0.0
+trojan_H,258,256,12,0,0,12,0,12,0,0.046875,0.0
+trojan_NOT,258,236,11,0,0,11,0,11,0,0.046610169491525424,0.0

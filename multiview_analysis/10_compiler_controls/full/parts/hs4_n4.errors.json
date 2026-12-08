@@ -1,0 +1,18 @@
+[
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "hs4_n4",
+  "mutant_id": "hs4_n4__trojan_H__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 1.9518606422797014e-07
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "hs4_n4",
+  "mutant_id": "hs4_n4__trojan_H__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 1.9518606422797014e-07
+ }
+]

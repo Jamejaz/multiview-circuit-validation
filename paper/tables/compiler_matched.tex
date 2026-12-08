@@ -1,0 +1,36 @@
+\begin{table*}[!ht]
+\centering
+\caption{Pre-Execution Measures With Cancelling-Pair and Compiler-Derived Controls}
+\label{tab:compiler_matched}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Controls & Measure & \multicolumn{1}{c}{AUC [95\% CI]} & \multicolumn{1}{c}{Matched 5\%} & \multicolumn{1}{c}{Matched 10\%} \\
+\midrule
+Cancelling pairs & SIS & 0.647 [0.601, 0.694] & 4.2 (5.0) & 31.7 (10.0) \\
+ & CISS & 0.673 [0.624, 0.717] & 9.7 (5.0) & 29.3 (10.0) \\
+ & GSS & 0.637 [0.591, 0.685] & 2.0 (4.9) & 26.9 (10.0) \\
+ & EJS & 0.484 [0.468, 0.500] & 8.4 (4.2) & 11.5 (9.1) \\
+ & GES & 0.895 [0.858, 0.929] & 58.7 (5.0) & 62.7 (10.0) \\
+ & GED & 0.887 [0.839, 0.925] & 58.3 (5.0) & 73.1 (10.0) \\
+\midrule
+Compiler, cross-stage & SIS & 0.603 [0.587, 0.616] & 0.0 (0.0) & 0.0 (0.0) \\
+ & CISS & 0.608 [0.593, 0.622] & 5.6 (4.9) & 12.2 (10.3) \\
+ & GSS & 0.605 [0.589, 0.618] & 0.0 (0.0) & 0.0 (0.0) \\
+ & EJS & 0.551 [0.541, 0.559] & 8.0 (5.3) & 14.0 (10.3) \\
+ & GES & 0.599 [0.584, 0.616] & 5.3 (5.1) & 12.0 (10.0) \\
+ & GED & 0.637 [0.621, 0.654] & 6.2 (5.3) & 11.5 (9.9) \\
+\midrule
+Compiler, stage-aligned (routing) & SIS & 0.897 [0.823, 0.953] & 44.5 (6.2) & 76.0 (12.9) \\
+ & CISS & 0.658 [0.539, 0.764] & 13.2 (6.2) & 23.3 (9.5) \\
+ & GSS & 0.889 [0.810, 0.950] & 41.8 (6.2) & 73.2 (13.3) \\
+ & EJS & 0.511 [0.472, 0.535] & 3.5 (0.0) & 6.0 (0.0) \\
+ & GES & 0.638 [0.536, 0.731] & 31.1 (0.0) & 34.6 (10.7) \\
+ & GED & 0.370 [0.264, 0.482] & 4.4 (4.9) & 6.1 (10.7) \\
+\bottomrule
+\end{tabular}
+
+\vspace{2pt}
+{\footnotesize\raggedright 76 references, 39 algorithms. Cancelling pairs: controls of Section~\ref{sec:semantics-preserving}, with mutants of the same references. Cross-stage: reference compared with a compiled control or compiled mutant. Stage-aligned: compiled reference compared with the compiled mutant under the same configuration and seed; controls are the 54 routing seed pairs that differ. AUC: behavior-changing mutants against controls, with 95\% interval from resampling algorithms. Matched: median sensitivity (\%) over 500 calibration splits at a 5\% or 10\% target control flag rate, with the median achieved control flag rate in parentheses.\par}
+\end{table*}

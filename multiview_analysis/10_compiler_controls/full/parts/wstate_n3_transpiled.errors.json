@@ -1,0 +1,18 @@
+[
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "wstate_n3_transpiled",
+  "mutant_id": "wstate_n3_transpiled__gate_substitution__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 9.074161398871239e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "wstate_n3_transpiled",
+  "mutant_id": "wstate_n3_transpiled__gate_substitution__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 9.074161398871239e-06
+ }
+]

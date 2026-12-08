@@ -1,0 +1,63 @@
+{
+  "generated": 3233,
+  "effective": 3214,
+  "behavior_changing": 2488,
+  "unchanged_output_effective": 701,
+  "changed_but_OIS_ge_0_95": 25,
+  "references": 86,
+  "by_operator": {
+    "gate_deletion_1q": {
+      "effective": 430,
+      "behavior_changing": 340,
+      "SIS_cov": 0.07352941176470588,
+      "CISS_cov": 0.8911764705882353
+    },
+    "gate_deletion_2q": {
+      "effective": 329,
+      "behavior_changing": 260,
+      "SIS_cov": 0.36923076923076925,
+      "CISS_cov": 0.9769230769230769
+    },
+    "gate_insertion": {
+      "effective": 430,
+      "behavior_changing": 291,
+      "SIS_cov": 0.08934707903780069,
+      "CISS_cov": 0.9484536082474226
+    },
+    "gate_reorder": {
+      "effective": 411,
+      "behavior_changing": 325,
+      "SIS_cov": 0.06461538461538462,
+      "CISS_cov": 0.64
+    },
+    "gate_substitution": {
+      "effective": 400,
+      "behavior_changing": 276,
+      "SIS_cov": 0.0,
+      "CISS_cov": 0.0
+    },
+    "qubit_swap": {
+      "effective": 354,
+      "behavior_changing": 242,
+      "SIS_cov": 0.1322314049586777,
+      "CISS_cov": 0.512396694214876
+    },
+    "trojan_H": {
+      "effective": 430,
+      "behavior_changing": 420,
+      "SIS_cov": 0.10476190476190476,
+      "CISS_cov": 0.9714285714285714
+    },
+    "trojan_NOT": {
+      "effective": 430,
+      "behavior_changing": 334,
+      "SIS_cov": 0.09580838323353294,
+      "CISS_cov": 0.9221556886227545
+    }
+  },
+  "SIS_blind_spots_among_behavior_changing": 2212,
+  "blind_spots_also_missed_by_CISS": 607,
+  "of_which_gate_substitution": 276,
+  "substitution_behavior_changing": 276,
+  "substitution_SIS_flagged": 0
+}

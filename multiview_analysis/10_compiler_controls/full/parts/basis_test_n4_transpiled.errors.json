@@ -1,0 +1,34 @@
+[
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_test_n4_transpiled",
+  "mutant_id": "basis_test_n4_transpiled__gate_insertion__0.1",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 5.807113140333626e-07
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_test_n4_transpiled",
+  "mutant_id": "basis_test_n4_transpiled__trojan_NOT__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 4.390838890748865e-08
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_test_n4_transpiled",
+  "mutant_id": "basis_test_n4_transpiled__gate_insertion__0.1",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 5.807113140333626e-07
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_test_n4_transpiled",
+  "mutant_id": "basis_test_n4_transpiled__trojan_NOT__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 4.390838890748865e-08
+ }
+]

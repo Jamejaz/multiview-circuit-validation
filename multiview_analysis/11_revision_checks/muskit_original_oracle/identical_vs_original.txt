@@ -1,0 +1,5 @@
+program, files in released testResults, identical mutants, identical mutants whose released verdicts equal the ORIGINAL's verdicts on every input, differ, not found, original failed inputs
+('CE', 455, 211, 211, 0, 0, 32)
+('IQFT', 358, 251, 251, 0, 0, 32)
+('LittleBV', 329, 117, 0, 117, 0, 24)
+('QRAM', 354, 147, 147, 0, 0, 30)

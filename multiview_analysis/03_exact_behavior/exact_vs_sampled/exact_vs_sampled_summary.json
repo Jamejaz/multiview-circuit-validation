@@ -1,0 +1,53 @@
+{
+  "n_P3": 2028,
+  "n_refs": 86,
+  "B_ideal_describe": {
+    "count": 2028.0,
+    "mean": 0.235196,
+    "std": 0.293085,
+    "min": 0.0,
+    "25%": 0.0,
+    "50%": 0.133975,
+    "75%": 0.342595,
+    "max": 1.0
+  },
+  "ideal_identical_n": 159,
+  "ideal_identical_meas_n": 227,
+  "joint_vs_meas_identical_disagree": 68,
+  "pearson_ideal_sampled": 0.9980635698363162,
+  "spearman_ideal_sampled": 0.9943443836542682,
+  "abs_diff_describe": {
+    "count": 2028.0,
+    "mean": 0.00848,
+    "std": 0.017343,
+    "min": 0.0,
+    "25%": 0.0,
+    "50%": 0.002586,
+    "75%": 0.009035,
+    "max": 0.159388
+  },
+  "mean_signed_sampled_minus_ideal": -0.005156722784907255,
+  "flag_crosstab_ideal_rows_sampled_cols": {
+    "false": {
+      "false": 126,
+      "true": 1
+    },
+    "true": {
+      "false": 35,
+      "true": 1866
+    }
+  },
+  "flag_disagree_n": 36,
+  "flag_sampled_only_n": 35,
+  "flag_ideal_only_n": 1,
+  "ideal_identical_but_sampled_flag_n": 34,
+  "flag_rate_ideal": 0.9206114398422091,
+  "flag_rate_sampled": 0.9373767258382643,
+  "unchanged_rows_in_OIS_scope": 36,
+  "unchanged_B_ideal_max_JSD": 8.98196919950737e-10,
+  "unchanged_B_sampled_below_tau": 17,
+  "spearman_absdiff_vs_ref_entropy": 0.3479573338098856,
+  "spearman_absdiff_vs_ref_support": 0.35014067621342976,
+  "meas_flag_rate": 0.883629191321499,
+  "joint_meas_flag_disagree": 75
+}

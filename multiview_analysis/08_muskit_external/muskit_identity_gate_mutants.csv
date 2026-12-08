@@ -1,0 +1,4 @@
+program,n,REF_changed,SPEC_changed,oracle_killed,SIS_flag,CISS_flag
+CE,18,0,0,18,9,14
+IQFT,15,0,0,15,0,13
+QRAM,16,0,0,16,7,16

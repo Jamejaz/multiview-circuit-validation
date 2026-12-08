@@ -1,0 +1,181 @@
+{
+ "n_cases": 452,
+ "n_errors_or_exclusions": 4,
+ "exclusions_by_stage": {
+  "mutant_behaviour_changed_by_compiler": 4
+ },
+ "n_references": 10,
+ "n_algorithms": 10,
+ "composition": [
+  {
+   "case_type": "compiled_mutant_cross_stage",
+   "transform": "basis_translate",
+   "n": 40,
+   "references": 10,
+   "algorithms": 10,
+   "representation_changed": 40,
+   "equivalent_exact": 2,
+   "behavior_change_0_95": 38
+  },
+  {
+   "case_type": "compiled_mutant_cross_stage",
+   "transform": "line_route_1",
+   "n": 40,
+   "references": 10,
+   "algorithms": 10,
+   "representation_changed": 40,
+   "equivalent_exact": 2,
+   "behavior_change_0_95": 38
+  },
+  {
+   "case_type": "compiled_mutant_cross_stage",
+   "transform": "optimize_1",
+   "n": 40,
+   "references": 10,
+   "algorithms": 10,
+   "representation_changed": 40,
+   "equivalent_exact": 2,
+   "behavior_change_0_95": 38
+  },
+  {
+   "case_type": "compiled_mutant_cross_stage",
+   "transform": "optimize_3",
+   "n": 36,
+   "references": 9,
+   "algorithms": 9,
+   "representation_changed": 36,
+   "equivalent_exact": 2,
+   "behavior_change_0_95": 34
+  },
+  {
+   "case_type": "compiled_mutant_stage_aligned",
+   "transform": "basis_translate",
+   "n": 40,
+   "references": 10,
+   "algorithms": 10,
+   "representation_changed": 40,
+   "equivalent_exact": 2,
+   "behavior_change_0_95": 38
+  },
+  {
+   "case_type": "compiled_mutant_stage_aligned",
+   "transform": "line_route_1",
+   "n": 40,
+   "references": 10,
+   "algorithms": 10,
+   "representation_changed": 40,
+   "equivalent_exact": 2,
+   "behavior_change_0_95": 38
+  },
+  {
+   "case_type": "compiled_mutant_stage_aligned",
+   "transform": "optimize_1",
+   "n": 40,
+   "references": 10,
+   "algorithms": 10,
+   "representation_changed": 40,
+   "equivalent_exact": 2,
+   "behavior_change_0_95": 38
+  },
+  {
+   "case_type": "compiled_mutant_stage_aligned",
+   "transform": "optimize_3",
+   "n": 36,
+   "references": 9,
+   "algorithms": 9,
+   "representation_changed": 32,
+   "equivalent_exact": 2,
+   "behavior_change_0_95": 34
+  },
+  {
+   "case_type": "compiler_benign_cross_stage",
+   "transform": "basis_translate",
+   "n": 20,
+   "references": 10,
+   "algorithms": 10,
+   "representation_changed": 20,
+   "equivalent_exact": 20,
+   "behavior_change_0_95": 0
+  },
+  {
+   "case_type": "compiler_benign_cross_stage",
+   "transform": "line_route_1",
+   "n": 20,
+   "references": 10,
+   "algorithms": 10,
+   "representation_changed": 20,
+   "equivalent_exact": 20,
+   "behavior_change_0_95": 0
+  },
+  {
+   "case_type": "compiler_benign_cross_stage",
+   "transform": "optimize_1",
+   "n": 20,
+   "references": 10,
+   "algorithms": 10,
+   "representation_changed": 18,
+   "equivalent_exact": 20,
+   "behavior_change_0_95": 0
+  },
+  {
+   "case_type": "compiler_benign_cross_stage",
+   "transform": "optimize_3",
+   "n": 20,
+   "references": 10,
+   "algorithms": 10,
+   "representation_changed": 18,
+   "equivalent_exact": 20,
+   "behavior_change_0_95": 0
+  },
+  {
+   "case_type": "compiler_benign_stage_aligned",
+   "transform": "basis_translate",
+   "n": 10,
+   "references": 10,
+   "algorithms": 10,
+   "representation_changed": 0,
+   "equivalent_exact": 10,
+   "behavior_change_0_95": 0
+  },
+  {
+   "case_type": "compiler_benign_stage_aligned",
+   "transform": "line_route_1",
+   "n": 10,
+   "references": 10,
+   "algorithms": 10,
+   "representation_changed": 7,
+   "equivalent_exact": 10,
+   "behavior_change_0_95": 0
+  },
+  {
+   "case_type": "compiler_benign_stage_aligned",
+   "transform": "optimize_1",
+   "n": 10,
+   "references": 10,
+   "algorithms": 10,
+   "representation_changed": 0,
+   "equivalent_exact": 10,
+   "behavior_change_0_95": 0
+  },
+  {
+   "case_type": "compiler_benign_stage_aligned",
+   "transform": "optimize_3",
+   "n": 10,
+   "references": 10,
+   "algorithms": 10,
+   "representation_changed": 0,
+   "equivalent_exact": 10,
+   "behavior_change_0_95": 0
+  },
+  {
+   "case_type": "original_mutant",
+   "transform": "none",
+   "n": 20,
+   "references": 10,
+   "algorithms": 10,
+   "representation_changed": 20,
+   "equivalent_exact": 1,
+   "behavior_change_0_95": 19
+  }
+ ]
+}

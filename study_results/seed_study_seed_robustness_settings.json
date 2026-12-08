@@ -1,0 +1,30 @@
+{
+  "metric_code": "study_code/metric_pipeline.py",
+  "circuits_root": "data/QASMBench",
+  "mutation_seeds": [
+    42,
+    2727543821,
+    2207150826,
+    508070823,
+    1505698380,
+    1703033196,
+    1600338967,
+    1277837829,
+    1857762792,
+    3160045732
+  ],
+  "simulator_seed": 2026,
+  "shots": 1024,
+  "threshold": 0.95,
+  "severity_levels": [
+    0.1,
+    0.3,
+    0.6
+  ],
+  "max_struct_qubits": 40,
+  "max_ois_qubits": 14,
+  "max_gates": 2000,
+  "max_circuits": 0,
+  "font": "Times New Roman",
+  "png_dpi": 600
+}

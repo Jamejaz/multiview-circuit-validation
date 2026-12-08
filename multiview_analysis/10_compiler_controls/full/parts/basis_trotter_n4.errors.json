@@ -1,0 +1,290 @@
+[
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__gate_deletion_1q__0.1",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 1.1782765288219843e-05
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__gate_deletion_1q__0.3",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 2.364295278015874e-05
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__gate_deletion_1q__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 2.1635721535090782e-05
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__gate_deletion_2q__0.1",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 9.68818693033699e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__gate_deletion_2q__0.3",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 6.617925224100106e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__gate_deletion_2q__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 4.1416957466577195e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__gate_insertion__0.1",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 7.000473854305031e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__gate_insertion__0.3",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 1.6174654621658622e-05
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__gate_reorder__0.1",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 4.9519284643076075e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__gate_reorder__0.3",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 1.0371838645928323e-07
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__gate_reorder__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 1.0097084569934553e-07
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__gate_substitution__0.1",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 2.2282361289612147e-05
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__gate_substitution__0.3",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 6.5317184277024695e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__gate_substitution__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 2.5927699512883623e-05
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__trojan_H__0.1",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 1.6197901220802325e-05
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__trojan_NOT__0.1",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 1.9576289302199462e-05
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__trojan_NOT__0.3",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 3.6297250157158576e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__trojan_NOT__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 0,
+  "tv": 2.5290399738313555e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__gate_deletion_1q__0.1",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 1.1782765288219843e-05
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__gate_deletion_1q__0.3",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 2.364295278015874e-05
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__gate_deletion_1q__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 2.1635721535090782e-05
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__gate_deletion_2q__0.1",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 9.68818693033699e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__gate_deletion_2q__0.3",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 6.617925224100106e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__gate_deletion_2q__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 4.1416957466577195e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__gate_insertion__0.1",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 7.000473854305031e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__gate_insertion__0.3",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 1.6174654621658622e-05
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__gate_reorder__0.1",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 4.9519284643076075e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__gate_reorder__0.3",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 1.0371838645928323e-07
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__gate_reorder__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 1.0097084569934553e-07
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__gate_substitution__0.1",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 2.2282361289612147e-05
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__gate_substitution__0.3",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 6.5317184277024695e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__gate_substitution__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 2.5927699512883623e-05
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__trojan_H__0.1",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 1.6197901220802325e-05
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__trojan_NOT__0.1",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 1.9576289302199462e-05
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__trojan_NOT__0.3",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 3.6297250157158576e-06
+ },
+ {
+  "stage": "mutant_behaviour_changed_by_compiler",
+  "circuit_id": "basis_trotter_n4",
+  "mutant_id": "basis_trotter_n4__trojan_NOT__0.6",
+  "transform": "optimize_3",
+  "compiler_seed": 17,
+  "tv": 2.5290399738313555e-06
+ }
+]

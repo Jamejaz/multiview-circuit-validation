@@ -1,0 +1,181 @@
+{
+ "n_cases": 31205,
+ "n_errors_or_exclusions": 128,
+ "exclusions_by_stage": {
+  "mutant_behaviour_changed_by_compiler": 128
+ },
+ "n_references": 76,
+ "n_algorithms": 39,
+ "composition": [
+  {
+   "case_type": "compiled_mutant_cross_stage",
+   "transform": "basis_translate",
+   "n": 3594,
+   "references": 76,
+   "algorithms": 39,
+   "representation_changed": 3586,
+   "equivalent_exact": 272,
+   "behavior_change_0_95": 3318
+  },
+  {
+   "case_type": "compiled_mutant_cross_stage",
+   "transform": "line_route_1",
+   "n": 3594,
+   "references": 76,
+   "algorithms": 39,
+   "representation_changed": 3581,
+   "equivalent_exact": 272,
+   "behavior_change_0_95": 3318
+  },
+  {
+   "case_type": "compiled_mutant_cross_stage",
+   "transform": "optimize_1",
+   "n": 3594,
+   "references": 76,
+   "algorithms": 39,
+   "representation_changed": 3594,
+   "equivalent_exact": 272,
+   "behavior_change_0_95": 3318
+  },
+  {
+   "case_type": "compiled_mutant_cross_stage",
+   "transform": "optimize_3",
+   "n": 3466,
+   "references": 76,
+   "algorithms": 39,
+   "representation_changed": 3430,
+   "equivalent_exact": 272,
+   "behavior_change_0_95": 3190
+  },
+  {
+   "case_type": "compiled_mutant_stage_aligned",
+   "transform": "basis_translate",
+   "n": 3594,
+   "references": 76,
+   "algorithms": 39,
+   "representation_changed": 3586,
+   "equivalent_exact": 272,
+   "behavior_change_0_95": 3318
+  },
+  {
+   "case_type": "compiled_mutant_stage_aligned",
+   "transform": "line_route_1",
+   "n": 3594,
+   "references": 76,
+   "algorithms": 39,
+   "representation_changed": 3568,
+   "equivalent_exact": 272,
+   "behavior_change_0_95": 3318
+  },
+  {
+   "case_type": "compiled_mutant_stage_aligned",
+   "transform": "optimize_1",
+   "n": 3594,
+   "references": 76,
+   "algorithms": 39,
+   "representation_changed": 3570,
+   "equivalent_exact": 272,
+   "behavior_change_0_95": 3318
+  },
+  {
+   "case_type": "compiled_mutant_stage_aligned",
+   "transform": "optimize_3",
+   "n": 3466,
+   "references": 76,
+   "algorithms": 39,
+   "representation_changed": 2998,
+   "equivalent_exact": 272,
+   "behavior_change_0_95": 3190
+  },
+  {
+   "case_type": "compiler_benign_cross_stage",
+   "transform": "basis_translate",
+   "n": 152,
+   "references": 76,
+   "algorithms": 39,
+   "representation_changed": 84,
+   "equivalent_exact": 152,
+   "behavior_change_0_95": 0
+  },
+  {
+   "case_type": "compiler_benign_cross_stage",
+   "transform": "line_route_1",
+   "n": 152,
+   "references": 76,
+   "algorithms": 39,
+   "representation_changed": 133,
+   "equivalent_exact": 152,
+   "behavior_change_0_95": 0
+  },
+  {
+   "case_type": "compiler_benign_cross_stage",
+   "transform": "optimize_1",
+   "n": 152,
+   "references": 76,
+   "algorithms": 39,
+   "representation_changed": 138,
+   "equivalent_exact": 152,
+   "behavior_change_0_95": 0
+  },
+  {
+   "case_type": "compiler_benign_cross_stage",
+   "transform": "optimize_3",
+   "n": 152,
+   "references": 76,
+   "algorithms": 39,
+   "representation_changed": 138,
+   "equivalent_exact": 152,
+   "behavior_change_0_95": 0
+  },
+  {
+   "case_type": "compiler_benign_stage_aligned",
+   "transform": "basis_translate",
+   "n": 76,
+   "references": 76,
+   "algorithms": 39,
+   "representation_changed": 0,
+   "equivalent_exact": 76,
+   "behavior_change_0_95": 0
+  },
+  {
+   "case_type": "compiler_benign_stage_aligned",
+   "transform": "line_route_1",
+   "n": 76,
+   "references": 76,
+   "algorithms": 39,
+   "representation_changed": 54,
+   "equivalent_exact": 76,
+   "behavior_change_0_95": 0
+  },
+  {
+   "case_type": "compiler_benign_stage_aligned",
+   "transform": "optimize_1",
+   "n": 76,
+   "references": 76,
+   "algorithms": 39,
+   "representation_changed": 0,
+   "equivalent_exact": 76,
+   "behavior_change_0_95": 0
+  },
+  {
+   "case_type": "compiler_benign_stage_aligned",
+   "transform": "optimize_3",
+   "n": 76,
+   "references": 76,
+   "algorithms": 39,
+   "representation_changed": 0,
+   "equivalent_exact": 76,
+   "behavior_change_0_95": 0
+  },
+  {
+   "case_type": "original_mutant",
+   "transform": "none",
+   "n": 1797,
+   "references": 76,
+   "algorithms": 39,
+   "representation_changed": 1797,
+   "equivalent_exact": 136,
+   "behavior_change_0_95": 1659
+  }
+ ]
+}

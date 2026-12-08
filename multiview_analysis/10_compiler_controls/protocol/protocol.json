@@ -1,0 +1,70 @@
+{
+  "protocol_version": "2026-10-09.prepilot.v1",
+  "status": "FROZEN_DESIGN_NOT_EXECUTED",
+  "manuscript": "Multi-View Validation of Quantum Circuits Under Controlled Mutations: Structural, Interaction, and Behavioral Blind Spots",
+  "integration": {
+    "new_research_question": false,
+    "existing_questions": ["RQ2", "RQ3"],
+    "methods_insert_after": "Section 5.3, Semantics-preserving controls",
+    "results_insert_after": "Section 6.2.3, Table 7",
+    "calibration_insert_after": "Section 6.3.2, Table 9",
+    "do_not_modify_existing_corpus": true
+  },
+  "hypothesis": "The disagreement among structural, interaction-level, sequence-based, graph-based and observed-behavior representations may change when controls and mutants arise through ordinary compiler transformations, not only artificial gate-pair insertions.",
+  "corpus": {
+    "full": "Use the existing 76 unitary-compatible QASMBench reference circuits and original mutant files where compatible. Do not redefine the original 3192 mutants or 1140 controls.",
+    "pilot": "Ten references, chosen and frozen by algorithm, width, depth and gate-set strata before compiling; up to two pre-existing mutants per reference for initial feasibility.",
+    "primary_observation": "Original manuscript's exact output distribution, all-zero input and its specified classical output register.",
+    "exclusion_rule": "Exclude circuit pairs only for documented parsing/delivery/compilation failures, incompatible output registers, unsupported dynamic behavior in unitary-only pilot, or compiler-induced observed output changes beyond tolerance. Do not exclude a passing pair merely because the representation did not change.",
+    "grouped_splits": "Hold out whole algorithm families/identifiers, including variants, controls and mutants. No circuit leaks between calibration and evaluation."
+  },
+  "transforms": [
+    {"id":"optimize_1", "config":"Qiskit optimization_level=1, same logical output contract"},
+    {"id":"optimize_3", "config":"Qiskit optimization_level=3, same logical output contract"},
+    {"id":"basis_translate", "config":"Qiskit optimization_level=0, basis_gates=['rz','sx','x','cx']"},
+    {"id":"line_route_1", "config":"Qiskit optimization_level=1, bidirectional line coupling map, SABRE layout and routing, same basis gates"}
+  ],
+  "compiler_seeds": [0,17],
+  "comparison_types": {
+    "cross_stage_benign": "C versus T(C)",
+    "cross_stage_mutated": "C versus T(M(C))",
+    "stage_aligned_benign": "T_0(C) versus T_17(C), separately for each transformation",
+    "stage_aligned_mutated": "T_s(C) versus T_s(M(C))"
+  },
+  "measurements": {
+    "preexecution": ["SIS", "CISS", "GSS", "EJS", "GES", "GED"],
+    "behavior": "OISideal = 1 - Jensen-Shannon distance of exact output distributions, base 2",
+    "primary_positive": "OISideal < 0.95, as in the original study; also retain and report the continuous OISideal and exact-output-equality construct.",
+    "controls": "Compiler outputs whose exact observed distribution matches the original reference; report transformed and identity-returning outputs separately, but keep both in frozen denominators.",
+    "control_flag_term": "Flag on behavior-preserving transformation, rather than generic false positive for detecting representation changes.",
+    "calibration": "Held-out algorithm-group calibration at 5% and 10% benign-control flag targets, report achieved FPR and sensitivity separately for cross-stage and stage-aligned contrasts.",
+    "secondary": ["2Q gate count and depth before/after", "compiler runtime", "scorer runtime", "operator-specific sensitivity", "identity-returning compilation rate", "invalid/excluded rate"],
+    "unit_of_uncertainty": "original algorithm, not individual compiler seed, circuit variant or mutant"
+  },
+  "validity": {
+    "observational_tolerance_total_variation": 1e-8,
+    "absolute_unitary_equivalence_claim": false,
+    "explanation": "Exact output equality for the tested input and output mapping is not proof of arbitrary-input semantic equivalence. Do not claim semantic equivalence beyond the evidence actually checked.",
+    "original_implementation_required": "Use original paper implementations of the six pre-execution metrics; no reweighted/new score is permitted.",
+    "reproduction_gate": "Before the new experiment, reproduce a small frozen set of previously stored baseline scores and the original exact OIS at tolerance 1e-8; if not achieved mark BLOCKED, not a scientific NO_GO."
+  },
+  "pilot_gate": {
+    "go_to_full_study_if": [
+      "At least 8/10 selected reference circuits have at least one compiler-generated valid control in two or more frozen settings",
+      "At least five selected reference circuits produce one or more nontrivial compiler-generated control representations",
+      "No qualifying compiler control violates the original output observation; failures are documented and excluded before scoring",
+      "Original metric adapter reproduces frozen original scores without being changed or retuned",
+      "At least one meaningful cross-stage and one stage-aligned analysis is feasible, otherwise the stage-aligned analysis is explicitly marked infeasible"
+    ],
+    "full_go_after": "Reproduce the major direction and cost/flag-rate trade-off in the full study with grouped uncertainty; at least two compiler transformation classes; sensitivity analyses; no post-hoc metric tuning.",
+    "stop_on": "Unrecoverable original metrics, wrong output mapping, systematic compiler-semantic failures, or no meaningful nontrivial controls after the frozen pilot."
+  },
+  "reporting": {
+    "no_new_rq": true,
+    "no_new_metric": true,
+    "no_new_primary_dataset_counts": true,
+    "do_not_insert_results_until_run": true,
+    "meaningful_null_or_reversal_is_allowed": true,
+    "replication_package": "All circuit hashes, selected manifest, compiler settings, seeds, per-case outputs, exclusions, score adapter revision and run metadata."
+  }
+}

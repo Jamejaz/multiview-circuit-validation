@@ -1,0 +1,18 @@
+{
+  "pairs": 30,
+  "SIS_ok": 30,
+  "CISS_ok": 30,
+  "GSS_ok": 30,
+  "EJS_ok": 30,
+  "GES_ok": 30,
+  "GED_ok": 30,
+  "B_ideal_ok": 30,
+  "all_pass": true,
+  "tolerances": {
+    "scores": 5e-07,
+    "B_ideal": 1e-08
+  },
+  "cache": "unitary-fingerprint cache warmed in corpus row order (see paper_bridge.warm_unitary_cache)",
+  "selection": "30 smallest sha256(mutant_id) among P3 pairs of the 76 unitary-compatible references",
+  "gate0": "PASS"
+}

@@ -1,0 +1,8 @@
+{
+  "pairs": 2064,
+  "refs": 86,
+  "roundtrip_SIS_fail": 0,
+  "roundtrip_CISS_fail": 0,
+  "max_norm_err": 1.7119639039719914e-13,
+  "runtime_sec": 155.3
+}

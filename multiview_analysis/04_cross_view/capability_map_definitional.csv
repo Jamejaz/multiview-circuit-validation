@@ -1,0 +1,41 @@
+metric,operator,class,terms_invariant_by_construction,share_score_eq_1,rationale,ideal_identical_rate
+SIS,gate_deletion_1q,PARTIAL,sis_d_cx,0.0,,0.0310077519379844
+CISS,gate_deletion_1q,PARTIAL,ciss_d_inter,0.0,,0.0310077519379844
+GSS,gate_deletion_1q,CAPABLE,,0.0,,0.0310077519379844
+EJS,gate_deletion_1q,INVARIANT,,1.0,only the set of 2q-coupled qubit pairs is compared,0.0310077519379844
+GES,gate_deletion_1q,CAPABLE,,0.0,,0.0310077519379844
+SIS,gate_deletion_2q,CAPABLE,,0.0,,0.0865800865800865
+CISS,gate_deletion_2q,CAPABLE,,0.0,,0.0865800865800865
+GSS,gate_deletion_2q,CAPABLE,,0.0,,0.0865800865800865
+EJS,gate_deletion_2q,CAPABLE,,0.528,,0.0865800865800865
+GES,gate_deletion_2q,CAPABLE,,0.0,,0.0865800865800865
+SIS,gate_insertion,PARTIAL,sis_d_cx,0.0,,0.0232558139534883
+CISS,gate_insertion,PARTIAL,ciss_d_inter,0.0,,0.0232558139534883
+GSS,gate_insertion,CAPABLE,,0.0,,0.0232558139534883
+EJS,gate_insertion,INVARIANT,,1.0,only the set of 2q-coupled qubit pairs is compared,0.0232558139534883
+GES,gate_insertion,CAPABLE,,0.0,,0.0232558139534883
+SIS,gate_reorder,PARTIAL,sis_d_gate|sis_d_cx,0.149,gate count and CX count are order-free,0.0235294117647058
+CISS,gate_reorder,PARTIAL,ciss_d_inter|ciss_d_usage,0.0,interaction and usage terms are multiset-based (order-free),0.0235294117647058
+GSS,gate_reorder,CAPABLE,,0.259,,0.0235294117647058
+EJS,gate_reorder,INVARIANT,,1.0,only the set of 2q-coupled qubit pairs is compared,0.0235294117647058
+GES,gate_reorder,CAPABLE,,0.016,,0.0235294117647058
+SIS,gate_substitution,INVARIANT,sis_d_gate|sis_d_depth|sis_d_cx|sis_d_topo,1.0,"1q->1q replacement keeps gate count, depth, CX count and DAG shape",0.0595238095238095
+CISS,gate_substitution,PARTIAL,ciss_d_edge|ciss_d_inter|ciss_d_usage,0.0,"edge, interaction and usage terms ignore gate identity of 1q gates; only node features and order change",0.0595238095238095
+GSS,gate_substitution,INVARIANT,,1.0,"gate count, depth, CX count unchanged",0.0595238095238095
+EJS,gate_substitution,INVARIANT,,1.0,only the set of 2q-coupled qubit pairs is compared,0.0595238095238095
+GES,gate_substitution,CAPABLE,,0.0,,0.0595238095238095
+SIS,qubit_swap,PARTIAL,sis_d_cx,0.0,,0.313953488372093
+CISS,qubit_swap,CAPABLE,,0.0,,0.313953488372093
+GSS,qubit_swap,CAPABLE,,0.0,,0.313953488372093
+EJS,qubit_swap,CAPABLE,,0.279,,0.313953488372093
+GES,qubit_swap,CAPABLE,,0.0,,0.313953488372093
+SIS,trojan_H,PARTIAL,sis_d_cx,0.0,,0.003875968992248
+CISS,trojan_H,PARTIAL,ciss_d_inter,0.0,,0.003875968992248
+GSS,trojan_H,CAPABLE,,0.0,,0.003875968992248
+EJS,trojan_H,INVARIANT,,1.0,only the set of 2q-coupled qubit pairs is compared,0.003875968992248
+GES,trojan_H,CAPABLE,,0.0,,0.003875968992248
+SIS,trojan_NOT,PARTIAL,sis_d_cx,0.0,,0.0852713178294573
+CISS,trojan_NOT,PARTIAL,ciss_d_inter,0.0,,0.0852713178294573
+GSS,trojan_NOT,CAPABLE,,0.0,,0.0852713178294573
+EJS,trojan_NOT,INVARIANT,,1.0,only the set of 2q-coupled qubit pairs is compared,0.0852713178294573
+GES,trojan_NOT,CAPABLE,,0.0,,0.0852713178294573
